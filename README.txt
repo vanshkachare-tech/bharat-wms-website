@@ -1,0 +1,1 @@
+Bharat WMS website v6 final pixel-match pass focusing on logo exactness, hero/dashboard exactness, section spacing, and footer exactness.

@@ -1,0 +1,1669 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharat WMS — Smarter Warehouses. Stronger Supply Chains.</title>
+  <meta name="description" content="Bharat WMS helps Indian warehouses run smarter, from dock to dispatch." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f6f9fd;
+      --card:#ffffff;
+      --stroke:#dfe8f4;
+      --stroke2:#edf2f9;
+      --text:#122746;
+      --muted:#6d7c92;
+      --blue:#0d62da;
+      --blue2:#0b4fb6;
+      --blue3:#052b72;
+      --sky:#69c2ff;
+      --green:#22b26a;
+      --orange:#f0aa42;
+      --purple:#8f61ea;
+      --red:#f0808a;
+      --shadow:0 20px 50px rgba(8,45,110,.08);
+      --radius:22px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      background:var(--bg);
+      color:var(--text);
+    }
+    a{text-decoration:none;color:inherit}
+    svg{display:block}
+    .wrap{
+      width:min(1280px, calc(100% - 36px));
+      margin:0 auto;
+    }
+    .page{
+      max-width:1900px;
+      margin:0 auto;
+      background:#fff;
+      box-shadow:0 0 0 1px #edf2f8 inset;
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--stroke);
+      border-radius:22px;
+      box-shadow:0 8px 20px rgba(8,45,110,.03);
+    }
+    .section{padding:16px 0}
+
+    /* Header */
+    .topbar{
+      position:sticky;
+      top:0;
+      z-index:50;
+      background:rgba(255,255,255,.97);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid var(--stroke2);
+    }
+    .nav{
+      height:78px;
+      display:flex;
+      align-items:center;
+      gap:26px;
+      position:relative;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      min-width:max-content;
+    }
+    .brand-logo{
+      width:44px;
+      height:44px;
+      flex:0 0 auto;
+    }
+    .brand-copy{
+      display:flex;
+      flex-direction:column;
+      line-height:1;
+    }
+    .brand-copy strong{
+      font-size:20px;
+      font-weight:900;
+      color:#1257c8;
+      letter-spacing:-.04em;
+    }
+    .brand-copy small{
+      font-size:8px;
+      color:#708198;
+      margin-top:4px;
+    }
+    .links{
+      margin-left:auto;
+      display:flex;
+      gap:30px;
+      align-items:center;
+      color:#30445f;
+      font-size:14px;
+      font-weight:600;
+    }
+    .links a.dd::after{
+      content:"▾";
+      font-size:10px;
+      color:#8394aa;
+      margin-left:6px;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      height:50px;
+      padding:0 24px;
+      border-radius:10px;
+      font-size:14px;
+      font-weight:700;
+      border:1px solid transparent;
+      transition:.18s ease;
+      white-space:nowrap;
+    }
+    .btn:hover{transform:translateY(-1px)}
+    .btn-main{
+      color:#fff;
+      background:linear-gradient(135deg,#156eeb,#0a49b0);
+      box-shadow:0 12px 28px rgba(13,98,218,.22);
+    }
+    .hamburger{
+      display:none;
+      margin-left:auto;
+      background:transparent;
+      border:0;
+      padding:8px;
+      cursor:pointer;
+    }
+    .hamburger span{
+      display:block;
+      width:24px;
+      height:2px;
+      border-radius:999px;
+      background:#16375f;
+      margin:5px 0;
+    }
+    .mobile-menu{
+      display:none;
+      position:absolute;
+      left:0;
+      right:0;
+      top:74px;
+      background:#fff;
+      border:1px solid var(--stroke);
+      border-radius:16px;
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    .mobile-menu a{
+      display:block;
+      padding:14px 16px;
+      border-top:1px solid #eef3fa;
+      font-size:14px;
+      font-weight:600;
+      color:#334862;
+    }
+    .mobile-menu a:first-child{border-top:0}
+
+    /* Hero */
+    .hero{
+      border-bottom:1px solid var(--stroke2);
+      background:#fff;
+    }
+    .hero-shell{
+      position:relative;
+      min-height:560px;
+      overflow:hidden;
+      background:
+        radial-gradient(circle at 22% 38%, rgba(25,120,255,.16), transparent 25%),
+        linear-gradient(90deg,#03245e 0%, #08347e 44%, rgba(7,50,123,.98) 60%, rgba(7,46,112,.90) 73%, rgba(7,43,104,.82) 100%);
+    }
+    .hero-shell::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+      pointer-events:none;
+    }
+    .warehouse-bg{
+      position:absolute;
+      top:0;
+      right:0;
+      bottom:0;
+      width:44%;
+      background:
+        linear-gradient(0deg, rgba(2,12,30,.22), rgba(2,12,30,.22)),
+        repeating-linear-gradient(90deg, rgba(255,255,255,.08) 0 5px, transparent 5px 108px),
+        repeating-linear-gradient(0deg, rgba(255,255,255,.08) 0 5px, transparent 5px 82px),
+        linear-gradient(90deg, rgba(255,255,255,.02), rgba(255,255,255,.12) 30%, rgba(255,255,255,.03));
+    }
+    .warehouse-bg::before,
+    .warehouse-bg::after{
+      content:"";
+      position:absolute;
+      top:0;
+      bottom:0;
+      width:31%;
+      background:linear-gradient(90deg, rgba(255,255,255,.11), rgba(255,255,255,.02) 18%, rgba(0,0,0,.18));
+      opacity:.43;
+    }
+    .warehouse-bg::before{right:24%}
+    .warehouse-bg::after{right:0}
+    .hero-grid{
+      position:relative;
+      z-index:2;
+      display:grid;
+      grid-template-columns:.92fr 1.08fr;
+      gap:28px;
+      align-items:center;
+      padding:28px 38px 18px;
+    }
+    .tag{
+      display:inline-flex;
+      align-items:center;
+      padding:8px 14px;
+      border:1px solid rgba(255,255,255,.28);
+      border-radius:999px;
+      background:rgba(255,255,255,.03);
+      color:#dce7fb;
+      font-size:13px;
+    }
+    .hero-copy h1{
+      margin:18px 0 0;
+      max-width:515px;
+      color:#fff;
+      font-size:67px;
+      line-height:1.06;
+      letter-spacing:-.068em;
+    }
+    .hero-copy h1 span{color:var(--sky)}
+    .hero-copy p{
+      margin:22px 0 0;
+      max-width:520px;
+      color:#dbe7fb;
+      font-size:16px;
+      line-height:1.74;
+    }
+    .hero-actions{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      margin-top:26px;
+    }
+    .btn-light{
+      background:#fff;
+      color:#1158ca;
+      box-shadow:0 10px 24px rgba(0,0,0,.08);
+    }
+    .btn-ghost{
+      color:#fff;
+      border-color:rgba(255,255,255,.48);
+      background:transparent;
+    }
+    .hero-points{
+      margin-top:22px;
+      display:flex;
+      gap:22px;
+      flex-wrap:wrap;
+      color:#e4eefc;
+      font-size:13px;
+    }
+
+    /* Hero visual */
+    .hero-visual{
+      position:relative;
+      min-height:450px;
+    }
+    .laptop{
+      position:absolute;
+      top:18px;
+      left:8px;
+      right:42px;
+      z-index:3;
+    }
+    .laptop-frame{
+      position:relative;
+      padding:9px;
+      background:#141921;
+      border:9px solid #212a35;
+      border-radius:24px;
+      box-shadow:0 38px 78px rgba(0,0,0,.34);
+    }
+    .camera{
+      position:absolute;
+      top:5px;
+      left:50%;
+      transform:translateX(-50%);
+      width:7px;
+      height:7px;
+      border-radius:50%;
+      background:#4b5461;
+    }
+    .screen{
+      display:grid;
+      grid-template-columns:92px 1fr;
+      min-height:382px;
+      border-radius:15px;
+      overflow:hidden;
+      background:#fff;
+    }
+    .laptop-base{
+      width:112%;
+      height:24px;
+      margin-left:-6%;
+      background:linear-gradient(180deg,#f2f3f6,#a1abb8);
+      border-radius:0 0 110px 110px;
+      box-shadow:0 12px 18px rgba(0,0,0,.22);
+    }
+
+    .app-sidebar{
+      padding:10px 10px 12px;
+      border-right:1px solid #e7edf6;
+      background:#fff;
+    }
+    .mini-brand{
+      display:flex;
+      align-items:center;
+      gap:6px;
+      margin-bottom:10px;
+    }
+    .mini-brand svg{width:22px;height:22px}
+    .mini-brand strong{
+      font-size:8px;
+      line-height:1.2;
+      color:#1059cb;
+    }
+    .app-link{
+      display:flex;
+      align-items:center;
+      gap:6px;
+      padding:7px 8px;
+      margin:2px 0;
+      font-size:8px;
+      font-weight:600;
+      color:#55667e;
+      border-radius:8px;
+    }
+    .app-link i{
+      display:block;
+      width:9px;
+      height:9px;
+      border-radius:2px;
+      background:currentColor;
+      opacity:.9;
+      font-style:normal;
+    }
+    .app-link.active{
+      color:#fff;
+      background:#0f61d8;
+    }
+
+    .app-main{
+      padding:10px 11px 12px;
+      background:#fff;
+    }
+    .app-top{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      margin-bottom:8px;
+    }
+    .search-mini{
+      flex:1;
+      min-width:250px;
+      max-width:282px;
+      height:28px;
+      padding:0 12px;
+      display:flex;
+      align-items:center;
+      border:1px solid #e7edf7;
+      border-radius:999px;
+      background:#f4f6fb;
+      color:#9aa7b9;
+      font-size:8px;
+    }
+    .top-meta{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      color:#5d6d84;
+      font-size:8px;
+    }
+    .top-meta .dot{
+      width:8px;
+      height:8px;
+      border-radius:50%;
+      background:#0d60d8;
+    }
+    .top-meta .avatar{
+      width:18px;
+      height:18px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      background:#cad5e7;
+      font-size:9px;
+    }
+
+    .welcome{
+      display:grid;
+      grid-template-columns:1fr 112px;
+      gap:10px;
+      padding:11px;
+      border:1px solid #e7edf7;
+      border-radius:12px;
+      background:#fff;
+      margin-bottom:8px;
+    }
+    .welcome strong{
+      font-size:13px;
+      color:#18263f;
+    }
+    .welcome small{
+      display:block;
+      margin-top:4px;
+      font-size:8px;
+      color:#7a889a;
+    }
+    .welcome-art{
+      position:relative;
+      height:52px;
+    }
+    .welcome-art .warehouse{
+      position:absolute;
+      right:0;
+      bottom:0;
+      width:72px;
+      height:42px;
+      background:linear-gradient(135deg,#217de2,#0c53b7);
+      border-radius:3px;
+    }
+    .welcome-art .warehouse::before{
+      content:"";
+      position:absolute;
+      left:-6px;
+      top:-15px;
+      width:84px;
+      height:21px;
+      background:#4393eb;
+      clip-path:polygon(0 100%,50% 0,100% 100%);
+    }
+    .welcome-art .warehouse::after{
+      content:"";
+      position:absolute;
+      left:25px;
+      bottom:0;
+      width:21px;
+      height:24px;
+      background:#0f3568;
+    }
+    .welcome-art .box1,.welcome-art .box2,.welcome-art .box3{
+      position:absolute;
+      background:#cca16a;
+      border:1.6px solid #e5c08d;
+      border-radius:2px;
+    }
+    .welcome-art .box1{width:17px;height:13px;right:82px;bottom:0}
+    .welcome-art .box2{width:14px;height:11px;right:66px;bottom:0}
+    .welcome-art .box3{width:13px;height:10px;right:74px;bottom:13px}
+
+    .kpis{
+      display:grid;
+      grid-template-columns:repeat(6,1fr);
+      gap:6px;
+      margin-bottom:8px;
+    }
+    .kpi{
+      padding:8px;
+      border:1px solid #e7edf7;
+      border-radius:10px;
+    }
+    .kpi small{
+      display:block;
+      font-size:7px;
+      color:#7a879a;
+    }
+    .kpi strong{
+      display:block;
+      margin-top:4px;
+      font-size:12px;
+      color:#1b2940;
+    }
+    .kpi em{
+      display:block;
+      margin-top:4px;
+      font-style:normal;
+      font-size:6px;
+      color:#21ad66;
+    }
+    .flow-panel{
+      margin-bottom:8px;
+      padding:8px 10px;
+      border:1px solid #e7edf7;
+      border-radius:10px;
+    }
+    .flow-panel .label{
+      margin-bottom:8px;
+      font-size:7px;
+      font-weight:700;
+      color:#4e6079;
+    }
+    .flow-mini{
+      display:grid;
+      grid-template-columns:repeat(6,1fr);
+      gap:6px;
+      text-align:center;
+    }
+    .flow-mini div{
+      font-size:7px;
+      color:#6e7e94;
+    }
+    .flow-mini span{
+      display:block;
+      margin-bottom:4px;
+      font-size:9px;
+      font-weight:700;
+      color:#113f84;
+    }
+    .chart-grid{
+      display:grid;
+      grid-template-columns:1.12fr .68fr .98fr;
+      gap:8px;
+    }
+    .chart{
+      min-height:116px;
+      padding:10px;
+      border:1px solid #e7edf7;
+      border-radius:10px;
+      background:#fff;
+    }
+    .chart .title{
+      margin-bottom:8px;
+      font-size:7px;
+      font-weight:700;
+      color:#50617d;
+    }
+    .line-chart svg{width:100%;height:76px}
+    .bars{
+      display:flex;
+      align-items:flex-end;
+      gap:8px;
+      height:76px;
+      margin-top:2px;
+    }
+    .bars span{
+      flex:1;
+      border-radius:6px 6px 0 0;
+      background:linear-gradient(180deg,#7db1ff,#2f7cef);
+    }
+    .donut-wrap{
+      display:grid;
+      grid-template-columns:84px 1fr;
+      gap:10px;
+      align-items:center;
+    }
+    .donut{
+      width:82px;
+      height:82px;
+      border-radius:50%;
+      position:relative;
+      background:conic-gradient(var(--green) 0 57%, #1f77ff 57% 80%, var(--orange) 80% 90%, #f86066 90% 95%, var(--purple) 95% 100%);
+    }
+    .donut::after{
+      content:"45,678";
+      position:absolute;
+      inset:17px;
+      border-radius:50%;
+      background:#fff;
+      display:grid;
+      place-items:center;
+      color:#1d2b43;
+      font-size:10px;
+      font-weight:800;
+    }
+    .legend{
+      display:grid;
+      gap:5px;
+      font-size:7px;
+      color:#56677d;
+    }
+    .legend span::before{
+      content:"";
+      display:inline-block;
+      width:8px;
+      height:8px;
+      border-radius:50%;
+      margin-right:6px;
+      vertical-align:middle;
+    }
+    .legend .g::before{background:var(--green)}
+    .legend .b::before{background:#1f77ff}
+    .legend .o::before{background:var(--orange)}
+    .legend .r::before{background:#f86066}
+
+    .hero-objects{
+      position:absolute;
+      right:0;
+      bottom:-4px;
+      width:176px;
+      height:134px;
+      z-index:4;
+    }
+    .hero-objects .stack span{
+      position:absolute;
+      background:#d19f62;
+      border:2px solid #e7c18d;
+      border-radius:2px;
+    }
+    .hero-objects .a{width:24px;height:18px;left:0;bottom:0}
+    .hero-objects .b{width:23px;height:18px;left:24px;bottom:0}
+    .hero-objects .c{width:20px;height:16px;left:12px;bottom:18px}
+    .hero-objects .small-warehouse{
+      position:absolute;
+      right:36px;
+      bottom:0;
+      width:98px;
+      height:62px;
+      border-radius:4px;
+      background:linear-gradient(135deg,#237ce3,#0a4fa5);
+    }
+    .hero-objects .small-warehouse::before{
+      content:"";
+      position:absolute;
+      left:-8px;
+      top:-21px;
+      width:114px;
+      height:28px;
+      background:#4391e9;
+      clip-path:polygon(0 100%,50% 0,100% 100%);
+    }
+    .hero-objects .small-warehouse::after{
+      content:"";
+      position:absolute;
+      left:37px;
+      bottom:0;
+      width:28px;
+      height:36px;
+      background:#0f3568;
+    }
+    .hero-objects .forklift{
+      position:absolute;
+      right:0;
+      bottom:0;
+      width:55px;
+      height:40px;
+      border-radius:6px;
+      background:#f3ac09;
+    }
+    .hero-objects .forklift::before,
+    .hero-objects .forklift::after{
+      content:"";
+      position:absolute;
+      bottom:-7px;
+      width:14px;
+      height:14px;
+      border-radius:50%;
+      background:#252525;
+    }
+    .hero-objects .forklift::before{left:6px}
+    .hero-objects .forklift::after{right:6px}
+
+    /* Metrics row */
+    .metrics{
+      margin-top:14px;
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+    }
+    .metrics article{
+      position:relative;
+      display:flex;
+      align-items:center;
+      gap:18px;
+      padding:28px 34px;
+    }
+    .metrics article + article::before{
+      content:"";
+      position:absolute;
+      left:0;
+      top:22%;
+      bottom:22%;
+      width:1px;
+      background:var(--stroke);
+    }
+    .metric-icon{
+      width:54px;
+      height:54px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      font-size:19px;
+      font-weight:800;
+    }
+    .metrics strong{
+      display:block;
+      font-size:26px;
+      letter-spacing:-.05em;
+    }
+    .metrics small{
+      display:block;
+      font-size:14px;
+      font-weight:700;
+    }
+    .metrics p{
+      margin:6px 0 0;
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    /* Compare section */
+    .compare{
+      display:grid;
+      grid-template-columns:1.08fr .92fr;
+      overflow:hidden;
+    }
+    .compare .left,
+    .compare .right{
+      padding:26px 28px;
+    }
+    .compare h2{
+      margin:0;
+      font-size:22px;
+      line-height:1.22;
+      letter-spacing:-.04em;
+      color:#13264a;
+    }
+    .compare p{
+      margin:12px 0 0;
+      font-size:12px;
+      line-height:1.72;
+      color:var(--muted);
+    }
+    .issues{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:12px;
+      margin-top:20px;
+      max-width:580px;
+    }
+    .issue{
+      padding:14px;
+      border:1px solid var(--stroke);
+      border-radius:14px;
+      background:#fff;
+      color:#7a8797;
+      font-size:12px;
+      line-height:1.45;
+    }
+    .issue em{
+      font-style:normal;
+      color:#ef8794;
+    }
+    .compare .right{
+      position:relative;
+      background:linear-gradient(135deg,#f7fbff,#eef4fd);
+    }
+    .soft-pill{
+      display:inline-flex;
+      padding:8px 14px;
+      border-radius:999px;
+      background:#eef4fe;
+      border:1px solid #dbe7fa;
+      color:#115cd0;
+      font-size:12px;
+      font-weight:700;
+    }
+    .compare .right h2{
+      margin-top:14px;
+      max-width:420px;
+      font-size:24px;
+      color:#115bcd;
+    }
+    .compare ul{
+      list-style:none;
+      padding:0;
+      margin:18px 0 0;
+      display:grid;
+      gap:11px;
+      color:#324762;
+      font-size:12px;
+    }
+    .compare li::before{
+      content:"✓";
+      display:inline-grid;
+      place-items:center;
+      width:18px;
+      height:18px;
+      margin-right:8px;
+      border-radius:50%;
+      background:#115cd0;
+      color:#fff;
+      font-size:11px;
+    }
+    .solution-visual{
+      position:absolute;
+      right:12px;
+      bottom:10px;
+      width:220px;
+      height:126px;
+    }
+
+    /* title blocks */
+    .title-block{
+      text-align:center;
+      padding-top:2px;
+    }
+    .title-block h2{
+      margin:0;
+      font-size:22px;
+      line-height:1.2;
+      letter-spacing:-.04em;
+      color:#13264a;
+    }
+    .title-block p{
+      margin:8px 0 0;
+      font-size:12px;
+      color:#6d7d94;
+    }
+
+    /* Features */
+    .feature-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:16px;
+      margin-top:16px;
+    }
+    .feature{
+      padding:24px 24px 22px;
+    }
+    .feature .bubble{
+      width:54px;
+      height:54px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      font-size:20px;
+      font-weight:800;
+    }
+    .feature h3{
+      margin:16px 0 0;
+      font-size:17px;
+      letter-spacing:-.03em;
+    }
+    .feature p{
+      margin:12px 0 0;
+      min-height:72px;
+      color:#64758c;
+      font-size:13px;
+      line-height:1.7;
+    }
+    .feature a{
+      color:#0f63da;
+      font-size:13px;
+      font-weight:700;
+    }
+
+    /* Workflow */
+    .workflow{
+      padding:24px 22px 22px;
+    }
+    .workflow h2{
+      margin:0;
+      text-align:center;
+      font-size:21px;
+      letter-spacing:-.04em;
+    }
+    .workflow-line{
+      position:relative;
+      display:grid;
+      grid-template-columns:repeat(8,1fr);
+      gap:8px;
+      margin-top:22px;
+    }
+    .workflow-line::before{
+      content:"";
+      position:absolute;
+      left:5%;
+      right:5%;
+      top:20px;
+      border-top:2px dashed #d4dfef;
+      z-index:0;
+    }
+    .step{
+      position:relative;
+      z-index:1;
+      text-align:center;
+    }
+    .step .bubble{
+      width:42px;
+      height:42px;
+      margin:0 auto 10px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      background:#f2f6fd;
+      border:1px solid #e3ebf7;
+      color:#0f63da;
+      font-size:16px;
+      font-weight:800;
+    }
+    .step .bubble.done{
+      color:#20a961;
+      background:#eff8f2;
+    }
+    .step strong{
+      display:block;
+      font-size:11px;
+      line-height:1.42;
+      color:#22344f;
+    }
+
+    /* Impact */
+    .impact{
+      display:grid;
+      grid-template-columns:1.75fr .85fr;
+      gap:28px;
+      padding:26px 28px;
+    }
+    .impact h2{
+      margin:0;
+      font-size:22px;
+      letter-spacing:-.04em;
+    }
+    .impact p{
+      margin:12px 0 0;
+      font-size:13px;
+      color:var(--muted);
+      line-height:1.7;
+    }
+    .impact-grid{
+      display:grid;
+      grid-template-columns:repeat(6,1fr);
+      gap:12px;
+      margin-top:22px;
+    }
+    .mini-kpi{
+      padding:16px 10px 14px;
+      border:1px solid var(--stroke);
+      border-radius:14px;
+      text-align:center;
+    }
+    .mini-kpi .mini-icon{
+      width:26px;
+      height:26px;
+      margin:0 auto 8px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      font-size:12px;
+      font-weight:800;
+    }
+    .mini-kpi strong{
+      display:block;
+      font-size:18px;
+      color:#0f63da;
+      letter-spacing:-.04em;
+    }
+    .mini-kpi span{
+      display:block;
+      margin-top:6px;
+      font-size:11px;
+      line-height:1.35;
+      color:#65768d;
+    }
+    .secure{
+      background:#f0f5fd;
+      border-radius:18px;
+      padding:26px 28px;
+    }
+    .shield{
+      width:54px;
+      height:54px;
+      border-radius:16px;
+      display:grid;
+      place-items:center;
+      background:#1269e7;
+      color:#fff;
+      font-size:28px;
+    }
+    .secure h3{
+      margin:16px 0 0;
+      font-size:18px;
+      line-height:1.26;
+      letter-spacing:-.03em;
+    }
+    .secure ul{
+      margin:16px 0 0;
+      padding-left:18px;
+      color:#62738b;
+      font-size:13px;
+      line-height:1.8;
+    }
+
+    /* CTA */
+    .cta{
+      padding:0;
+      overflow:hidden;
+      background:linear-gradient(90deg,#1768e5 0%, #083b90 100%);
+      color:#fff;
+    }
+    .cta-shell{
+      display:grid;
+      grid-template-columns:1.2fr auto 220px;
+      align-items:center;
+      gap:24px;
+      padding:28px 40px;
+    }
+    .cta h2{
+      margin:0;
+      font-size:22px;
+      letter-spacing:-.04em;
+    }
+    .cta p{
+      margin:12px 0 0;
+      font-size:13px;
+      color:#e2edfe;
+    }
+    .cta-actions{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+    }
+    .cta-art{
+      height:110px;
+    }
+
+    /* Footer */
+    .footer{
+      margin-top:10px;
+      overflow:hidden;
+      border-radius:0 0 22px 22px;
+      background:linear-gradient(180deg,#062966,#042055);
+      color:#fff;
+    }
+    .footer-grid{
+      display:grid;
+      grid-template-columns:1.55fr repeat(5,1fr);
+      gap:34px;
+      padding:26px 38px 18px;
+    }
+    .footer .brand-copy strong{color:#fff}
+    .footer .brand-copy small{color:#bfcee7}
+    .footer-brand p{
+      margin:16px 0 0;
+      max-width:250px;
+      color:#d4e0f0;
+      font-size:13px;
+      line-height:1.7;
+    }
+    .socials{
+      display:flex;
+      gap:10px;
+      margin-top:16px;
+    }
+    .socials span{
+      width:34px;
+      height:34px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.08);
+      color:#fff;
+      font-size:14px;
+    }
+    .footer h4{
+      margin:0 0 14px;
+      font-size:15px;
+    }
+    .footer a,
+    .footer .plain{
+      display:block;
+      margin:11px 0;
+      color:#d9e5f5;
+      font-size:13px;
+      line-height:1.4;
+    }
+    .footer-bottom{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:20px;
+      padding:14px 38px 20px;
+      border-top:1px solid rgba(255,255,255,.10);
+      color:#d3dff0;
+      font-size:13px;
+    }
+
+    /* responsive */
+    @media (max-width:1200px){
+      .hero-grid{grid-template-columns:1fr}
+      .hero-visual{min-height:420px}
+      .metrics{grid-template-columns:1fr}
+      .metrics article + article::before{left:8%;right:8%;top:0;bottom:auto;width:auto;height:1px}
+      .compare{grid-template-columns:1fr}
+      .feature-grid{grid-template-columns:repeat(2,1fr)}
+      .workflow-line{grid-template-columns:repeat(4,1fr)}
+      .workflow-line::before{display:none}
+      .impact{grid-template-columns:1fr}
+      .impact-grid{grid-template-columns:repeat(3,1fr)}
+      .cta-shell{grid-template-columns:1fr auto}
+      .cta-art{display:none}
+      .footer-grid{grid-template-columns:repeat(3,1fr)}
+    }
+    @media (max-width:900px){
+      .links,.nav-action{display:none}
+      .hamburger{display:block}
+      .topbar.open .mobile-menu{display:block}
+      .hero-grid{padding:22px 20px 18px}
+      .hero-copy h1{font-size:54px}
+      .hero-visual{min-height:380px}
+      .laptop{left:0;right:0}
+      .screen{grid-template-columns:82px 1fr;min-height:300px}
+      .app-top{flex-wrap:wrap}
+      .search-mini{min-width:0;max-width:none}
+      .welcome{grid-template-columns:1fr}
+      .welcome-art{display:none}
+      .kpis{grid-template-columns:repeat(3,1fr)}
+      .kpis .kpi:nth-child(6){display:none}
+      .flow-mini{grid-template-columns:repeat(3,1fr)}
+      .chart-grid{grid-template-columns:1fr}
+      .chart-grid .chart:nth-child(2),
+      .chart-grid .chart:nth-child(3){display:none}
+      .hero-objects{transform:scale(.72);transform-origin:right bottom}
+      .issues{grid-template-columns:1fr}
+      .solution-visual{opacity:.22}
+      .footer-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:560px){
+      .wrap{width:min(100% - 20px, 1280px)}
+      .brand-copy strong{font-size:17px}
+      .brand-copy small{display:none}
+      .warehouse-bg{display:none}
+      .hero-copy h1{font-size:40px}
+      .hero-copy p{font-size:15px}
+      .hero-actions .btn{width:100%}
+      .hero-points{display:grid;gap:10px}
+      .hero-visual{min-height:250px}
+      .screen{grid-template-columns:1fr;min-height:235px}
+      .app-sidebar{display:none}
+      .hero-objects{display:none}
+      .metrics article{padding:24px 20px}
+      .compare .left,.compare .right{padding:22px}
+      .feature-grid{grid-template-columns:1fr}
+      .workflow{padding:22px 14px}
+      .workflow-line{grid-template-columns:repeat(2,1fr)}
+      .impact{padding:22px}
+      .impact-grid{grid-template-columns:repeat(2,1fr)}
+      .cta-shell{grid-template-columns:1fr;padding:24px 22px}
+      .cta-actions .btn{width:100%}
+      .footer-grid{grid-template-columns:1fr;padding:24px 22px 14px}
+      .footer-bottom{flex-direction:column;align-items:flex-start;padding:14px 22px 20px}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="wrap nav">
+        <a class="brand" href="#top" aria-label="Bharat WMS home">
+          <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1f7fff"/>
+                <stop offset="100%" stop-color="#0a4db5"/>
+              </linearGradient>
+            </defs>
+            <path d="M8 26 32 10l24 16" fill="none" stroke="url(#brandGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="12" y="22" width="40" height="30" rx="2.5" fill="none" stroke="#0a4fb6" stroke-width="4"/>
+            <rect x="20" y="29" width="24" height="17" fill="none" stroke="#0a4fb6" stroke-width="4"/>
+            <path d="M25 34h14M25 40h14" stroke="#1a7cff" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M16 18h32" stroke="#1a7cff" stroke-width="3.2" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-copy">
+            <strong>BHARAT WMS</strong>
+            <small>Smarter Warehouses. Stronger Supply Chains.</small>
+          </span>
+        </a>
+
+        <nav class="links">
+          <a class="dd" href="#product">Product</a>
+          <a class="dd" href="#solutions">Solutions</a>
+          <a class="dd" href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a class="dd" href="#resources">Resources</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-action">
+          <a class="btn btn-main" href="#contact">Book a Demo</a>
+        </div>
+
+        <button class="hamburger" aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="mobile-menu">
+          <a href="#product">Product</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#resources">Resources</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-shell">
+          <div class="warehouse-bg"></div>
+
+          <div class="wrap hero-grid">
+            <div class="hero-copy">
+              <span class="tag">Smart. Simple. Scalable.</span>
+              <h1>Run your warehouse smarter, from <span>dock to dispatch.</span></h1>
+              <p>Bharat WMS replaces Excel, paper records, and WhatsApp coordination with one connected platform for receiving, putaway, inventory, internal movement, picking, dispatch, and reporting—built for Indian warehouses.</p>
+
+              <div class="hero-actions">
+                <a class="btn btn-light" href="#contact">Request Demo →</a>
+                <a class="btn btn-ghost" href="#features">Explore Features</a>
+              </div>
+
+              <div class="hero-points">
+                <span>🇮🇳 Designed for Indian SMEs</span>
+                <span>◉ Quick to implement</span>
+                <span>◉ Easy to use</span>
+              </div>
+            </div>
+
+            <div class="hero-visual">
+              <div class="laptop">
+                <div class="laptop-frame">
+                  <div class="camera"></div>
+                  <div class="screen">
+                    <aside class="app-sidebar">
+                      <div class="mini-brand">
+                        <svg viewBox="0 0 64 64" aria-hidden="true">
+                          <path d="M8 26 32 10l24 16" fill="none" stroke="#1c7eff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                          <rect x="12" y="22" width="40" height="30" rx="2" fill="none" stroke="#0a4fb6" stroke-width="4"/>
+                          <rect x="20" y="29" width="24" height="17" fill="none" stroke="#0a4fb6" stroke-width="4"/>
+                        </svg>
+                        <strong>BHARAT<br>WMS</strong>
+                      </div>
+                      <div class="app-link active"><i></i>Home</div>
+                      <div class="app-link"><i></i>Inbound</div>
+                      <div class="app-link"><i></i>Inventory</div>
+                      <div class="app-link"><i></i>Outbound</div>
+                      <div class="app-link"><i></i>Orders</div>
+                      <div class="app-link"><i></i>Clients</div>
+                      <div class="app-link"><i></i>Billing</div>
+                      <div class="app-link"><i></i>Reports</div>
+                      <div class="app-link"><i></i>Settings</div>
+                    </aside>
+
+                    <div class="app-main">
+                      <div class="app-top">
+                        <div class="search-mini">🔍&nbsp;&nbsp;Search anything...</div>
+                        <div class="top-meta">
+                          <span class="dot"></span>
+                          <span class="dot" style="background:#f3a63d"></span>
+                          <span>Mumbai DC</span>
+                          <span>Admin</span>
+                          <span class="avatar">👤</span>
+                        </div>
+                      </div>
+
+                      <div class="welcome">
+                        <div>
+                          <strong>Welcome back, Admin! 👋</strong>
+                          <small>Run your warehouse smarter, from dock to dispatch.</small>
+                        </div>
+                        <div class="welcome-art" aria-hidden="true">
+                          <div class="warehouse"></div>
+                          <div class="box1"></div>
+                          <div class="box2"></div>
+                          <div class="box3"></div>
+                        </div>
+                      </div>
+
+                      <div class="kpis">
+                        <div class="kpi"><small>Total Inventory</small><strong>45,678</strong><em>↑ 10.2%</em></div>
+                        <div class="kpi"><small>Inbound Today</small><strong>128</strong><em>↑ 8.3%</em></div>
+                        <div class="kpi"><small>Outbound Today</small><strong>96</strong><em>↑ 15.2%</em></div>
+                        <div class="kpi"><small>Order Cycle Time</small><strong>342</strong><em>↓ 5.1%</em></div>
+                        <div class="kpi"><small>Accuracy</small><strong>99.21%</strong><em>↑ 4.3%</em></div>
+                        <div class="kpi"><small>On-time Dispatch</small><strong>93.6%</strong><em>↑ 2.6%</em></div>
+                      </div>
+
+                      <div class="flow-panel">
+                        <div class="label">Dock to Dispatch Flow</div>
+                        <div class="flow-mini">
+                          <div><span>ASN</span>156</div>
+                          <div><span>Gate Entry</span>43</div>
+                          <div><span>Receiving</span>35</div>
+                          <div><span>Putaway</span>62</div>
+                          <div><span>Picking</span>76</div>
+                          <div><span>Dispatch</span>39</div>
+                        </div>
+                      </div>
+
+                      <div class="chart-grid">
+                        <div class="chart line-chart">
+                          <div class="title">Inbound vs Outbound Trend</div>
+                          <svg viewBox="0 0 300 96" preserveAspectRatio="none">
+                            <polyline points="0,68 42,48 84,56 126,32 168,43 210,38 252,57 300,46" fill="none" stroke="#1a77ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <polyline points="0,80 42,67 84,70 126,51 168,60 210,53 252,69 300,64" fill="none" stroke="#25b26e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                          </svg>
+                        </div>
+
+                        <div class="chart">
+                          <div class="title">Order Cycle Time</div>
+                          <div class="bars">
+                            <span style="height:43%"></span>
+                            <span style="height:72%"></span>
+                            <span style="height:58%"></span>
+                            <span style="height:82%"></span>
+                            <span style="height:60%"></span>
+                            <span style="height:76%"></span>
+                          </div>
+                        </div>
+
+                        <div class="chart">
+                          <div class="title">Inventory Status</div>
+                          <div class="donut-wrap">
+                            <div class="donut"></div>
+                            <div class="legend">
+                              <span class="g">Available 58%</span>
+                              <span class="b">Reserved 18%</span>
+                              <span class="o">Transit 12%</span>
+                              <span class="r">Damaged 6%</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="laptop-base"></div>
+              </div>
+
+              <div class="hero-objects" aria-hidden="true">
+                <div class="stack">
+                  <span class="a"></span>
+                  <span class="b"></span>
+                  <span class="c"></span>
+                </div>
+                <div class="small-warehouse"></div>
+                <div class="forklift"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="wrap">
+          <section class="card metrics">
+            <article>
+              <div class="metric-icon" style="background:#edf4ff;color:#1467de">◎</div>
+              <div>
+                <strong>95%+</strong>
+                <small>Inventory Accuracy</small>
+                <p>Achieve best-in-class accuracy</p>
+              </div>
+            </article>
+            <article>
+              <div class="metric-icon" style="background:#eef9f3;color:#22ae66">◫</div>
+              <div>
+                <strong>30%</strong>
+                <small>Less Manual Work</small>
+                <p>Automate tasks, save time</p>
+              </div>
+            </article>
+            <article>
+              <div class="metric-icon" style="background:#fff5e8;color:#f1a030">⌂</div>
+              <div>
+                <strong>100%</strong>
+                <small>Real-time Visibility</small>
+                <p>Live data. Better decisions.</p>
+              </div>
+            </article>
+          </section>
+        </div>
+      </section>
+
+      <section class="section" id="product">
+        <div class="wrap">
+          <section class="card compare">
+            <div class="left">
+              <h2>Fragmented processes. Lost time. Higher costs.</h2>
+              <p>Most warehouses still run on spreadsheets, paper slips, and chat apps.</p>
+              <div class="issues">
+                <div class="issue"><em>✕</em> Manual data entry and rework</div>
+                <div class="issue"><em>✕</em> Inventory errors and stockouts</div>
+                <div class="issue"><em>✕</em> No real-time visibility</div>
+                <div class="issue"><em>✕</em> Delayed dispatch and unhappy clients</div>
+                <div class="issue"><em>✕</em> Siloed operations across teams and locations</div>
+              </div>
+            </div>
+
+            <div class="right">
+              <span class="soft-pill">The Bharat WMS Solution</span>
+              <h2>One connected platform to streamline every move.</h2>
+              <p>From inbound to dispatch, Bharat WMS connects people, processes, and data—so your warehouse runs smarter, faster, and more profitably.</p>
+
+              <ul>
+                <li>End-to-end workflow automation</li>
+                <li>Real-time inventory and order visibility</li>
+                <li>Mobile-friendly and easy to use</li>
+                <li>Built for Indian SMEs, 3PLs & DCs</li>
+              </ul>
+
+              <div class="solution-visual" aria-hidden="true">
+                <svg viewBox="0 0 250 150">
+                  <defs>
+                    <linearGradient id="solWall" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#d9e2ee"/>
+                      <stop offset="100%" stop-color="#c5d2e1"/>
+                    </linearGradient>
+                    <linearGradient id="solTruck" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#2e82e7"/>
+                      <stop offset="100%" stop-color="#0e59c1"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="116" y="42" width="86" height="60" fill="url(#solWall)" stroke="#8fa4bb"/>
+                  <polygon points="108,44 159,12 210,44" fill="#98acbf" stroke="#8197ae"/>
+                  <rect x="146" y="60" width="26" height="42" fill="#426586"/>
+                  <rect x="111" y="102" width="96" height="3" fill="#b9c6d5"/>
+                  <g transform="translate(32,94)">
+                    <rect x="0" y="16" width="30" height="16" rx="2" fill="url(#solTruck)"/>
+                    <polygon points="30,16 44,16 58,25 44,32 30,32" fill="#216fd3"/>
+                    <circle cx="14" cy="34" r="3" fill="#2a4159"/>
+                    <circle cx="40" cy="34" r="3" fill="#2a4159"/>
+                  </g>
+                  <g transform="translate(78,86)">
+                    <rect x="0" y="22" width="30" height="16" rx="2" fill="url(#solTruck)"/>
+                    <polygon points="30,22 44,22 58,31 44,38 30,38" fill="#216fd3"/>
+                    <circle cx="14" cy="40" r="3" fill="#2a4159"/>
+                    <circle cx="40" cy="40" r="3" fill="#2a4159"/>
+                  </g>
+                  <g transform="translate(186,92)">
+                    <rect x="0" y="16" width="30" height="16" rx="2" fill="url(#solTruck)"/>
+                    <polygon points="30,16 44,16 58,25 44,32 30,32" fill="#216fd3"/>
+                    <circle cx="14" cy="34" r="3" fill="#2a4159"/>
+                    <circle cx="40" cy="34" r="3" fill="#2a4159"/>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="wrap">
+          <div class="title-block">
+            <h2>Powerful features. Built for the way you work.</h2>
+            <p>Everything you need to run a modern warehouse—on one platform.</p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="card feature"><div class="bubble" style="background:#edf4ff;color:#1467de">⇩</div><h3>ASN & Receiving</h3><p>Create ASNs, plan appointments, and receive goods with speed and accuracy.</p><a href="#contact">Learn more →</a></article>
+            <article class="card feature"><div class="bubble" style="background:#eef9f3;color:#22ae66">▣</div><h3>Putaway</h3><p>Smart putaway rules and slotting recommendations for optimal storage.</p><a href="#contact">Learn more →</a></article>
+            <article class="card feature"><div class="bubble" style="background:#fff5e8;color:#f1a030">◫</div><h3>Inventory Management</h3><p>Real-time stock tracking, lot/serial management, expiry and cycle counting.</p><a href="#contact">Learn more →</a></article>
+            <article class="card feature"><div class="bubble" style="background:#edf4ff;color:#1467de">▰</div><h3>Internal Movement</h3><p>Move stock across locations seamlessly with full visibility and control.</p><a href="#contact">Learn more →</a></article>
+            <article class="card feature"><div class="bubble" style="background:#f3ecff;color:#8b5ee8">⌁</div><h3>Picking</h3><p>Wave, zone and batch picking for higher productivity and fewer errors.</p><a href="#contact">Learn more →</a></article>
+            <article class="card feature"><div class="bubble" style="background:#f3ecff;color:#8b5ee8">▣</div><h3>Dispatch</h3><p>Pack, ship and generate documents with on-time dispatch commitment.</p><a href="#contact">Learn more →</a></article>
+            <article class="card feature"><div class="bubble" style="background:#f3ecff;color:#8b5ee8">▥</div><h3>Reports & Visibility</h3><p>Dashboards and reports for performance, stock and operations.</p><a href="#contact">Learn more →</a></article>
+            <article class="card feature"><div class="bubble" style="background:#eef9f3;color:#22ae66">👥</div><h3>Multi-Client Support</h3><p>Built for 3PLs and multi-tenant operations with client-wise segregation.</p><a href="#contact">Learn more →</a></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="solutions">
+        <div class="wrap">
+          <section class="card workflow">
+            <h2>From Dock to Dispatch — A Seamless Workflow</h2>
+            <div class="workflow-line">
+              <div class="step"><div class="bubble">📝</div><strong>1. ASN / Advance Shipment Note</strong></div>
+              <div class="step"><div class="bubble">🚪</div><strong>2. Gate Entry</strong></div>
+              <div class="step"><div class="bubble">📦</div><strong>3. Receiving</strong></div>
+              <div class="step"><div class="bubble">🗂</div><strong>4. Putaway</strong></div>
+              <div class="step"><div class="bubble">🔁</div><strong>5. Internal Movement</strong></div>
+              <div class="step"><div class="bubble">🛒</div><strong>6. Picking</strong></div>
+              <div class="step"><div class="bubble">🚚</div><strong>7. Dispatch</strong></div>
+              <div class="step"><div class="bubble done">✓</div><strong>Delivered On Time</strong></div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <section class="card impact">
+            <div>
+              <h2>Real impact. Measurable results.</h2>
+              <p>Bharat WMS helps warehouses across India drive efficiency and growth.</p>
+
+              <div class="impact-grid">
+                <div class="mini-kpi"><div class="mini-icon" style="background:#edf4ff;color:#1467de">◎</div><strong>95%+</strong><span>Inventory Accuracy</span></div>
+                <div class="mini-kpi"><div class="mini-icon" style="background:#eef9f3;color:#22ae66">◫</div><strong>30%</strong><span>Less Manual Work</span></div>
+                <div class="mini-kpi"><div class="mini-icon" style="background:#fff5e8;color:#f1a030">◍</div><strong>20%</strong><span>Faster Order Fulfilment</span></div>
+                <div class="mini-kpi"><div class="mini-icon" style="background:#fff1f2;color:#ee6f79">✓</div><strong>99.5%</strong><span>On-time Dispatch</span></div>
+                <div class="mini-kpi"><div class="mini-icon" style="background:#f3ecff;color:#8b5ee8">☰</div><strong>100%</strong><span>Data Visibility</span></div>
+                <div class="mini-kpi"><div class="mini-icon" style="background:#eef9f3;color:#22ae66">₹</div><strong>Lower</strong><span>Operating Costs</span></div>
+              </div>
+            </div>
+
+            <aside class="secure">
+              <div class="shield">✓</div>
+              <h3>Secure. Reliable. Built for Scale.</h3>
+              <ul>
+                <li>Role-based access and audit trails</li>
+                <li>Cloud-ready with enterprise-grade security</li>
+                <li>Scale from a single warehouse to multi-location operations</li>
+              </ul>
+            </aside>
+          </section>
+        </div>
+      </section>
+
+      <section class="section" id="pricing">
+        <div class="wrap">
+          <section class="card cta">
+            <div class="cta-shell">
+              <div>
+                <h2>Ready to transform your warehouse?</h2>
+                <p>See Bharat WMS in action. Book a personalized demo today.</p>
+              </div>
+
+              <div class="cta-actions">
+                <a class="btn btn-light" href="#contact">Book a Demo →</a>
+                <a class="btn btn-ghost" href="#contact">Talk to Us →</a>
+              </div>
+
+              <div class="cta-art" aria-hidden="true">
+                <svg viewBox="0 0 220 112">
+                  <defs>
+                    <linearGradient id="ctaGrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#2f86ec"/>
+                      <stop offset="100%" stop-color="#0e57bf"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="100" y="40" width="90" height="56" rx="2" fill="url(#ctaGrad)"/>
+                  <polygon points="92,40 145,10 198,40" fill="#4394ec"/>
+                  <rect x="132" y="56" width="28" height="40" fill="#0e3569"/>
+                  <rect x="8" y="68" width="28" height="16" fill="#d39b5c" stroke="#e8c18c"/>
+                  <rect x="38" y="68" width="28" height="16" fill="#d39b5c" stroke="#e8c18c"/>
+                  <g transform="translate(166,50)">
+                    <rect x="0" y="22" width="30" height="18" rx="2" fill="#1761c1"/>
+                    <polygon points="30,22 44,22 58,31 44,40 30,40" fill="#216fd3"/>
+                    <circle cx="14" cy="42" r="3" fill="#253d56"/>
+                    <circle cx="40" cy="42" r="3" fill="#253d56"/>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <footer class="footer" id="contact">
+        <div class="wrap footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="#top">
+              <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M8 26 32 10l24 16" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="12" y="22" width="40" height="30" rx="2.5" fill="none" stroke="#ffffff" stroke-width="4"/>
+                <rect x="20" y="29" width="24" height="17" fill="none" stroke="#ffffff" stroke-width="4"/>
+                <path d="M25 34h14M25 40h14" stroke="#9ec8ff" stroke-width="3.2" stroke-linecap="round"/>
+                <path d="M16 18h32" stroke="#9ec8ff" stroke-width="3.2" stroke-linecap="round"/>
+              </svg>
+              <span class="brand-copy">
+                <strong>BHARAT WMS</strong>
+                <small>Smarter Warehouses. Stronger Supply Chains.</small>
+              </span>
+            </a>
+            <p>Affordable, easy-to-use warehouse management software for Indian SMEs, 3PLs and distribution centres.</p>
+            <div class="socials">
+              <span>in</span>
+              <span>○</span>
+              <span>◐</span>
+              <span>✕</span>
+            </div>
+          </div>
+
+          <div>
+            <h4>Product</h4>
+            <a href="#product">Overview</a>
+            <a href="#features">Features</a>
+            <a href="#solutions">Integrations</a>
+            <a href="#pricing">Pricing</a>
+          </div>
+
+          <div>
+            <h4>Solutions</h4>
+            <a href="#solutions">For 3PLs</a>
+            <a href="#solutions">For SMEs</a>
+            <a href="#solutions">Distribution Centres</a>
+            <a href="#solutions">Multi-Location Operations</a>
+          </div>
+
+          <div id="resources">
+            <h4>Resources</h4>
+            <a href="#">Blog</a>
+            <a href="#">Case Studies</a>
+            <a href="#">Help Center</a>
+            <a href="#">Downloads</a>
+          </div>
+
+          <div>
+            <h4>Company</h4>
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#contact">Contact Us</a>
+            <a href="#contact">Book a Demo</a>
+          </div>
+
+          <div>
+            <h4>Get in Touch</h4>
+            <a href="tel:+919876543210">☎ +91 98765 43210</a>
+            <a href="mailto:hello@bharatwms.com">✉ hello@bharatwms.com</a>
+            <span class="plain">⌖ Mumbai, India</span>
+          </div>
+        </div>
+
+        <div class="wrap footer-bottom">
+          <span>© 2026 Bharat WMS. All rights reserved.</span>
+          <span><a href="#">Privacy Policy</a> &nbsp;&nbsp; <a href="#">Terms of Service</a></span>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    const topbar = document.querySelector('.topbar');
+    const burger = document.querySelector('.hamburger');
+    const mobileLinks = document.querySelectorAll('.mobile-menu a');
+
+    if (burger) {
+      burger.addEventListener('click', () => {
+        const open = topbar.classList.toggle('open');
+        burger.setAttribute('aria-expanded', String(open));
+      });
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          topbar.classList.remove('open');
+          burger.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+  </script>
+</body>
+</html>
