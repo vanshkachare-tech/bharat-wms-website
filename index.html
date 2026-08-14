@@ -4,8 +4,63 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bharat WMS — Smarter Warehouses. Stronger Supply Chains.</title>
-  <meta name="description" content="Bharat WMS helps Indian warehouses run smarter, from dock to dispatch." />
+  <title>Bharat WMS | Warehouse Management Software for Indian Businesses</title>
+  <meta name="description" content="Bharat WMS is warehouse management software by DockSync Logistics Tech LLP for receiving, putaway, inventory, internal movement, picking, dispatch, billing and reporting." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0d62da" />
+
+  <!-- Add a canonical link after the final custom domain is chosen. -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="og-image.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Bharat WMS" />
+  <meta property="og:title" content="Bharat WMS | Warehouse Management Software for Indian Businesses" />
+  <meta property="og:description" content="Digitize receiving, putaway, inventory, movement, picking, dispatch, billing and reporting with Bharat WMS." />
+  <meta property="og:url" content="https://vanshkachare-tech.github.io/bharat-wms-website/" />
+  <meta property="og:image" content="https://vanshkachare-tech.github.io/bharat-wms-website/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Bharat WMS — Digital Transformation for Indian Warehouses" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bharat WMS | Warehouse Management Software for Indian Businesses" />
+  <meta name="twitter:description" content="Warehouse management software by DockSync Logistics Tech LLP for Indian businesses." />
+  <meta name="twitter:image" content="https://vanshkachare-tech.github.io/bharat-wms-website/og-image.png" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vanshkachare-tech.github.io/bharat-wms-website/#organization",
+      "name": "DockSync Logistics Tech LLP",
+      "email": "docksynclogisticstechllp@gmail.com",
+      "telephone": [
+        "+91 93262 65623",
+        "+91 87582 02089"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/company/docksync-logistics-tech-llp/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://vanshkachare-tech.github.io/bharat-wms-website/#software",
+      "name": "Bharat WMS",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "Warehouse management software for Indian businesses covering receiving, putaway, inventory, internal movement, picking, dispatch, billing and reporting.",
+      "provider": {
+        "@id": "https://vanshkachare-tech.github.io/bharat-wms-website/#organization"
+      },
+      "url": "https://vanshkachare-tech.github.io/bharat-wms-website/"
+    }
+  ]
+}
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -182,14 +237,16 @@
       min-height:560px;
       overflow:hidden;
       background:
-        radial-gradient(circle at 22% 38%, rgba(25,120,255,.16), transparent 25%),
-        linear-gradient(90deg,#03245e 0%, #08347e 44%, rgba(7,50,123,.98) 60%, rgba(7,46,112,.90) 73%, rgba(7,43,104,.82) 100%);
+        radial-gradient(circle at 22% 36%, rgba(73,154,255,.16), transparent 24%),
+        linear-gradient(90deg, #04245d 0%, #08347f 34%, #0a3b8a 50%, #0a3b87 64%, #09326f 100%);
     }
     .hero-shell::after{
       content:"";
       position:absolute;
       inset:0;
-      background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.01) 18%, rgba(255,255,255,.012) 100%),
+        radial-gradient(circle at 58% 8%, rgba(255,255,255,.08), transparent 15%);
       pointer-events:none;
     }
     .warehouse-bg{
@@ -197,25 +254,44 @@
       top:0;
       right:0;
       bottom:0;
-      width:44%;
+      width:56%;
       background:
-        linear-gradient(0deg, rgba(2,12,30,.22), rgba(2,12,30,.22)),
-        repeating-linear-gradient(90deg, rgba(255,255,255,.08) 0 5px, transparent 5px 108px),
-        repeating-linear-gradient(0deg, rgba(255,255,255,.08) 0 5px, transparent 5px 82px),
-        linear-gradient(90deg, rgba(255,255,255,.02), rgba(255,255,255,.12) 30%, rgba(255,255,255,.03));
+        linear-gradient(0deg, rgba(2,12,30,.14), rgba(2,12,30,.14)),
+        url('hero-warehouse-custom.jpg');
+      background-repeat:no-repeat;
+      background-position:70% center;
+      background-size:cover;
+      opacity:1;
+      filter:saturate(.94) contrast(1.03) brightness(.74);
+      pointer-events:none;
     }
-    .warehouse-bg::before,
+    .warehouse-bg::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(90deg,
+        rgba(4,36,94,1) 0%,
+        rgba(4,36,94,1) 18%,
+        rgba(5,47,116,.997) 30%,
+        rgba(7,58,140,.975) 41%,
+        rgba(8,62,145,.90) 49%,
+        rgba(8,58,136,.72) 56%,
+        rgba(7,50,118,.50) 63%,
+        rgba(6,42,101,.30) 71%,
+        rgba(5,38,92,.15) 80%,
+        rgba(5,38,92,.06) 89%,
+        rgba(5,38,92,0) 100%
+      );
+    }
     .warehouse-bg::after{
       content:"";
       position:absolute;
-      top:0;
-      bottom:0;
-      width:31%;
-      background:linear-gradient(90deg, rgba(255,255,255,.11), rgba(255,255,255,.02) 18%, rgba(0,0,0,.18));
-      opacity:.43;
+      inset:0;
+      background:
+        linear-gradient(90deg, transparent 76%, rgba(0,0,0,.11) 100%),
+        radial-gradient(circle at 76% 12%, rgba(255,255,255,.07), transparent 15%);
+      opacity:.34;
     }
-    .warehouse-bg::before{right:24%}
-    .warehouse-bg::after{right:0}
     .hero-grid{
       position:relative;
       z-index:2;
@@ -609,72 +685,7 @@
     .legend .o::before{background:var(--orange)}
     .legend .r::before{background:#f86066}
 
-    .hero-objects{
-      position:absolute;
-      right:0;
-      bottom:-4px;
-      width:176px;
-      height:134px;
-      z-index:4;
-    }
-    .hero-objects .stack span{
-      position:absolute;
-      background:#d19f62;
-      border:2px solid #e7c18d;
-      border-radius:2px;
-    }
-    .hero-objects .a{width:24px;height:18px;left:0;bottom:0}
-    .hero-objects .b{width:23px;height:18px;left:24px;bottom:0}
-    .hero-objects .c{width:20px;height:16px;left:12px;bottom:18px}
-    .hero-objects .small-warehouse{
-      position:absolute;
-      right:36px;
-      bottom:0;
-      width:98px;
-      height:62px;
-      border-radius:4px;
-      background:linear-gradient(135deg,#237ce3,#0a4fa5);
-    }
-    .hero-objects .small-warehouse::before{
-      content:"";
-      position:absolute;
-      left:-8px;
-      top:-21px;
-      width:114px;
-      height:28px;
-      background:#4391e9;
-      clip-path:polygon(0 100%,50% 0,100% 100%);
-    }
-    .hero-objects .small-warehouse::after{
-      content:"";
-      position:absolute;
-      left:37px;
-      bottom:0;
-      width:28px;
-      height:36px;
-      background:#0f3568;
-    }
-    .hero-objects .forklift{
-      position:absolute;
-      right:0;
-      bottom:0;
-      width:55px;
-      height:40px;
-      border-radius:6px;
-      background:#f3ac09;
-    }
-    .hero-objects .forklift::before,
-    .hero-objects .forklift::after{
-      content:"";
-      position:absolute;
-      bottom:-7px;
-      width:14px;
-      height:14px;
-      border-radius:50%;
-      background:#252525;
-    }
-    .hero-objects .forklift::before{left:6px}
-    .hero-objects .forklift::after{right:6px}
+    .hero-objects{display:none !important}
 
     /* Metrics row */
     .metrics{
@@ -788,17 +799,26 @@
     }
     .compare ul{
       list-style:none;
-      padding:0;
+      padding:0 276px 0 0;
       margin:18px 0 0;
       display:grid;
       gap:11px;
       color:#324762;
       font-size:12px;
+      position:relative;
+      z-index:2;
+    }
+    .compare li{
+      display:flex;
+      align-items:flex-start;
+      min-width:0;
+      line-height:1.5;
     }
     .compare li::before{
       content:"✓";
       display:inline-grid;
       place-items:center;
+      flex:0 0 18px;
       width:18px;
       height:18px;
       margin-right:8px;
@@ -809,10 +829,16 @@
     }
     .solution-visual{
       position:absolute;
-      right:12px;
-      bottom:10px;
-      width:220px;
-      height:126px;
+      right:6px;
+      bottom:8px;
+      width:252px;
+      max-width:44%;
+      z-index:1;
+    }
+    .solution-visual img{
+      display:block;
+      width:100%;
+      height:auto;
     }
 
     /* title blocks */
@@ -1015,11 +1041,13 @@
       color:#fff;
     }
     .cta-shell{
+      position:relative;
       display:grid;
-      grid-template-columns:1.2fr auto 220px;
+      grid-template-columns:minmax(280px,1fr) auto 300px;
       align-items:center;
-      gap:24px;
-      padding:28px 40px;
+      column-gap:32px;
+      min-height:146px;
+      padding:28px 36px 28px 40px;
     }
     .cta h2{
       margin:0;
@@ -1033,11 +1061,33 @@
     }
     .cta-actions{
       display:flex;
-      gap:14px;
-      flex-wrap:wrap;
+      gap:16px;
+      flex-wrap:nowrap;
+      margin-right:0;
+      position:relative;
+      z-index:2;
+      justify-self:end;
+      white-space:nowrap;
+    }
+    .cta-shell > div:first-child{
+      position:relative;
+      z-index:2;
     }
     .cta-art{
-      height:110px;
+      position:absolute;
+      right:8px;
+      bottom:-2px;
+      width:300px;
+      height:140px;
+      z-index:1;
+      pointer-events:none;
+      filter:drop-shadow(0 10px 12px rgba(1,20,58,.24));
+    }
+    .cta-art svg{
+      width:100%;
+      height:100%;
+      display:block;
+      overflow:visible;
     }
 
     /* Footer */
@@ -1068,7 +1118,8 @@
       gap:10px;
       margin-top:16px;
     }
-    .socials span{
+    .socials span,
+    .socials a{
       width:34px;
       height:34px;
       border-radius:50%;
@@ -1102,6 +1153,127 @@
       font-size:13px;
     }
 
+
+    .article-source{
+      display:inline-flex;
+      align-items:center;
+      width:max-content;
+      margin:0 0 10px;
+      padding:5px 9px;
+      border:1px solid #dce7f5;
+      border-radius:999px;
+      background:#f5f8fd;
+      color:#64758d;
+      font-size:10px;
+      font-weight:700;
+      letter-spacing:.02em;
+    }
+    .external-article h3{margin-top:0}
+    .demo-consent{
+      margin:0;
+      color:#6b7b91;
+      font-size:11px;
+      line-height:1.6;
+    }
+    .demo-consent a{
+      color:#0d62da;
+      font-weight:700;
+      text-decoration:underline;
+      text-underline-offset:2px;
+    }
+    .footer-bottom{flex-wrap:wrap}
+    .footer-legal-contact{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:7px;
+    }
+    .footer-bottom .footer-legal-contact a,
+    .footer-bottom .footer-policy-links a{
+      display:inline;
+      margin:0;
+      color:#dce7f7;
+      font-size:12px;
+    }
+    @media (max-width:900px){
+      .footer-bottom{flex-direction:column;align-items:flex-start;gap:10px}
+      .footer-legal-contact{justify-content:flex-start}
+    }
+
+
+    .form-honeypot{
+      position:absolute !important;
+      left:-9999px !important;
+      width:1px !important;
+      height:1px !important;
+      opacity:0 !important;
+      pointer-events:none !important;
+    }
+    .demo-submit-status{
+      min-height:0;
+      display:none;
+      padding:11px 13px;
+      border-radius:10px;
+      font-size:12px;
+      line-height:1.55;
+    }
+    .demo-submit-status.is-visible{display:block}
+    .demo-submit-status.is-sending{
+      color:#36536f;
+      background:#f3f7fc;
+      border:1px solid #dce7f3;
+    }
+    .demo-submit-status.is-success{
+      color:#14683f;
+      background:#eef9f3;
+      border:1px solid #ccebd9;
+    }
+    .demo-submit-status.is-error{
+      color:#8a3037;
+      background:#fff3f4;
+      border:1px solid #f0cfd2;
+    }
+    .demo-submit-status a{
+      color:inherit;
+      font-weight:800;
+      text-decoration:underline;
+      text-underline-offset:2px;
+    }
+    #demo-submit-button[disabled]{
+      opacity:.65;
+      cursor:wait;
+      transform:none;
+    }
+
+
+    .socials .linkedin-link{
+      width:36px;
+      height:36px;
+      margin:0;
+      padding:0;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:50%;
+      background:rgba(255,255,255,.09);
+      border:1px solid rgba(255,255,255,.14);
+      color:#fff;
+      line-height:1;
+      transition:.18s ease;
+    }
+    .socials .linkedin-link:hover{
+      transform:translateY(-1px);
+      background:rgba(255,255,255,.16);
+      border-color:rgba(255,255,255,.24);
+    }
+    .socials .linkedin-icon{
+      width:17px;
+      height:17px;
+      display:block;
+      flex:none;
+    }
+
     /* responsive */
     @media (max-width:1200px){
       .hero-grid{grid-template-columns:1fr}
@@ -1114,8 +1286,20 @@
       .workflow-line::before{display:none}
       .impact{grid-template-columns:1fr}
       .impact-grid{grid-template-columns:repeat(3,1fr)}
-      .cta-shell{grid-template-columns:1fr auto}
-      .cta-art{display:none}
+      .cta-shell{
+        grid-template-columns:minmax(250px,1fr) auto 240px;
+        column-gap:24px;
+        padding-right:26px;
+      }
+      .cta-actions{
+        margin-right:0;
+        gap:12px;
+      }
+      .cta-art{
+        width:240px;
+        height:118px;
+        right:2px;
+      }
       .footer-grid{grid-template-columns:repeat(3,1fr)}
     }
     @media (max-width:900px){
@@ -1139,7 +1323,14 @@
       .chart-grid .chart:nth-child(3){display:none}
       .hero-objects{transform:scale(.72);transform-origin:right bottom}
       .issues{grid-template-columns:1fr}
-      .solution-visual{opacity:.22}
+      .solution-visual{
+        width:220px;
+        max-width:38%;
+        opacity:.98;
+      }
+      .compare ul{
+        padding-right:240px;
+      }
       .footer-grid{grid-template-columns:repeat(2,1fr)}
     }
     @media (max-width:560px){
@@ -1157,23 +1348,215 @@
       .hero-objects{display:none}
       .metrics article{padding:24px 20px}
       .compare .left,.compare .right{padding:22px}
+      .solution-visual{
+        position:static;
+        width:100%;
+        max-width:260px;
+        margin:18px auto 0;
+      }
+      .compare ul{
+        padding-right:0;
+      }
       .feature-grid{grid-template-columns:1fr}
       .workflow{padding:22px 14px}
       .workflow-line{grid-template-columns:repeat(2,1fr)}
       .impact{padding:22px}
       .impact-grid{grid-template-columns:repeat(2,1fr)}
-      .cta-shell{grid-template-columns:1fr;padding:24px 22px}
+      .cta-shell{
+        grid-template-columns:1fr;
+        min-height:250px;
+        padding:24px 22px 108px;
+      }
+      .cta-actions{
+        margin-right:0;
+      }
       .cta-actions .btn{width:100%}
+      .cta-art{
+        width:220px;
+        height:104px;
+        right:0;
+        bottom:-2px;
+      }
       .footer-grid{grid-template-columns:1fr;padding:24px 22px 14px}
       .footer-bottom{flex-direction:column;align-items:flex-start;padding:14px 22px 20px}
     }
+
+    .demo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.demo-grid label{display:flex;flex-direction:column;gap:8px;font-weight:700;color:#08234d}.demo-grid input,.demo-grid textarea{font:inherit;border:1px solid #d8e3f2;border-radius:10px;padding:13px 14px;background:#fff;color:#0a2144;outline:none}.demo-grid input:focus,.demo-grid textarea:focus{border-color:#1768e5;box-shadow:0 0 0 3px rgba(23,104,229,.10)}.demo-grid .wide{grid-column:1/-1}@media(max-width:700px){.demo-grid{grid-template-columns:1fr}.demo-grid .wide{grid-column:auto}}
+
+
+    /* Demo modal */
+    body.modal-open{overflow:hidden}
+    .demo-modal{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:22px}
+    .demo-modal.is-open{display:flex}
+    .demo-modal-backdrop{position:absolute;inset:0;background:rgba(3,18,48,.68);backdrop-filter:blur(5px)}
+    .demo-modal-panel{position:relative;z-index:1;width:min(760px,100%);max-height:min(88vh,820px);overflow:auto;background:#fff;border:1px solid #dfe8f4;border-radius:22px;box-shadow:0 34px 100px rgba(0,20,60,.32);padding:34px}
+    .demo-modal-close{position:absolute;top:14px;right:16px;width:40px;height:40px;border:0;border-radius:50%;background:#eef4fc;color:#17345b;font-size:28px;line-height:1;cursor:pointer}
+    .demo-modal-close:hover{background:#e0ebfa}
+    .demo-modal-head{padding-right:44px;margin-bottom:24px}
+    .demo-modal-kicker{display:inline-block;color:#1768e5;font-size:11px;font-weight:900;letter-spacing:.12em;margin-bottom:9px}
+    .demo-modal-head h2{margin:0;font-size:30px;letter-spacing:-.045em;color:#102746}
+    .demo-modal-head p{margin:10px 0 0;color:#697b93;line-height:1.65;font-size:14px}
+    .demo-modal-form{margin-top:8px}
+    .demo-modal-actions{display:flex;gap:12px;align-items:center}
+    .demo-cancel{background:#f3f6fb;color:#294261;border-color:#dbe5f2;cursor:pointer}
+    .contact-details{border-radius:14px;padding:0;transition:background .25s ease,box-shadow .25s ease,padding .25s ease,transform .25s ease}
+    .contact-details.is-highlighted{padding:16px;background:rgba(118,185,255,.14);box-shadow:0 0 0 2px rgba(148,204,255,.72),0 12px 32px rgba(0,0,0,.16);transform:translateY(-2px)}
+    .contact-details.is-highlighted .contact-link{color:#fff;font-weight:800;text-shadow:0 0 18px rgba(130,205,255,.5)}
+    .contact-email{overflow-wrap:anywhere}
+    @media(max-width:700px){.demo-modal{padding:12px}.demo-modal-panel{padding:26px 18px 22px;border-radius:18px}.demo-modal-head h2{font-size:25px}.demo-modal-actions{flex-direction:column;align-items:stretch}.demo-modal-actions .btn{width:100%}}
+  
+
+    /* v25 — responsive hardening & cross-device QA */
+    html{scroll-padding-top:92px}
+    body{overflow-x:clip}
+    .page{width:100%;max-width:none}
+    img{max-width:100%}
+    .btn{max-width:100%}
+    .hamburger{min-width:44px;min-height:44px;border-radius:10px}
+    .hamburger:focus-visible,
+    .btn:focus-visible,
+    .mobile-menu a:focus-visible,
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible{
+      outline:3px solid rgba(34,126,242,.32);
+      outline-offset:2px;
+    }
+    #product,#features,#solutions,#challenges,#resources,#demo,#contact,#contact-details{scroll-margin-top:92px}
+    .mobile-menu{
+      top:calc(100% - 4px);
+      max-height:calc(100dvh - 92px);
+      overflow-y:auto;
+      overscroll-behavior:contain;
+    }
+    .mobile-menu a{min-height:46px;display:flex;align-items:center}
+    .mobile-menu .mobile-demo{color:#0d62da;font-weight:800;background:#f3f7ff}
+    .demo-grid label{min-width:0}
+    .demo-grid input,.demo-grid textarea{width:100%;min-width:0}
+    .demo-grid input{min-height:46px}
+    .demo-grid textarea{min-height:112px;resize:vertical}
+    .demo-modal-panel{overscroll-behavior:contain;max-height:min(88dvh,820px)}
+    .demo-modal-close{min-width:44px;min-height:44px}
+
+    /* Use tablet navigation before the desktop links become cramped. */
+    @media (max-width:1050px){
+      .links,.nav-action{display:none}
+      .hamburger{display:block}
+      .topbar.open .mobile-menu{display:block}
+    }
+
+    /* Large tablets / small laptops: single-column hero, but reserve the
+       actual dashboard height so it never spills into the next section. */
+    @media (max-width:1200px){
+      .hero-copy h1{font-size:58px;max-width:620px}
+      .hero-copy p{max-width:620px}
+      .hero-visual{min-height:490px}
+      .metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+      .metrics article + article::before{
+        left:0;right:auto;top:22%;bottom:22%;width:1px;height:auto
+      }
+    }
+
+    @media (max-width:900px){
+      .hero-grid{padding-bottom:24px}
+      .hero-copy h1{font-size:54px;max-width:600px}
+      .hero-visual{min-height:550px}
+      .metrics article{gap:12px;padding:22px 18px}
+      .metric-icon{width:46px;height:46px;flex:0 0 46px}
+      .metrics strong{font-size:22px}
+      .warehouse-bg{width:60%;filter:saturate(.92) contrast(1.03) brightness(.70)}
+      .footer-grid{gap:26px}
+    }
+
+    /* Narrow tablets / large phones. */
+    @media (max-width:720px){
+      .cta-shell{
+        grid-template-columns:1fr;
+        min-height:auto;
+        row-gap:20px;
+        padding:26px 24px 116px;
+      }
+      .cta-shell > div:first-child{max-width:500px}
+      .cta-actions{justify-self:start;margin:0;flex-wrap:wrap}
+      .cta-art{width:220px;height:104px;right:0;bottom:-2px}
+    }
+
+    @media (max-width:680px){
+      .metrics{grid-template-columns:1fr}
+      .metrics article + article::before{
+        left:8%;right:8%;top:0;bottom:auto;width:auto;height:1px
+      }
+      .workflow-line{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}
+      .workflow-line::before{display:none}
+    }
+
+    /* Phones: keep the dashboard as a compact preview rather than allowing
+       its internal content to overflow into the metrics card. */
+    @media (max-width:560px){
+      .hero-shell{min-height:auto}
+      .hero-grid{padding-top:22px;padding-bottom:20px}
+      .hero-copy h1{font-size:40px;line-height:1.06;letter-spacing:-.055em}
+      .hero-copy p{line-height:1.68}
+      .hero-actions{gap:12px}
+      .hero-visual{min-height:330px}
+      .laptop{top:14px;left:0;right:0}
+      .laptop-frame{padding:7px;border-width:8px;border-radius:20px}
+      .screen{height:250px;min-height:0;overflow:hidden;border-radius:12px}
+      .app-main{padding:8px}
+      .app-top{gap:7px;margin-bottom:7px;flex-wrap:nowrap}
+      .search-mini{height:26px;padding:0 9px;font-size:7px}
+      .top-meta{gap:6px;font-size:7px;white-space:nowrap}
+      .welcome{padding:10px;margin-bottom:7px}
+      .welcome strong{font-size:12px}
+      .kpis{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-bottom:0}
+      .kpi{padding:7px 6px}
+      .kpis .kpi:nth-child(n+4){display:none}
+      .flow-panel,.chart-grid{display:none}
+      .laptop-base{height:18px}
+      .metrics article{padding:22px 20px}
+      .feature p{min-height:0}
+      .footer{border-radius:0}
+    }
+
+    @media (max-width:480px){
+      .cta-shell{padding:24px 20px 118px;row-gap:18px}
+      .cta-actions{width:100%;flex-direction:column;align-items:stretch;gap:12px}
+      .cta-actions .btn{width:100%}
+      .cta-art{width:205px;height:98px}
+      .demo-modal{padding:8px}
+      .demo-modal-panel{padding:24px 16px 20px;border-radius:16px}
+    }
+
+    @media (max-width:360px){
+      .hero-copy h1{font-size:38px}
+      .tag{font-size:12px;padding:7px 12px}
+      .cta-shell{padding-left:18px;padding-right:18px}
+      .footer-grid{padding-left:20px;padding-right:20px}
+      .footer-bottom{padding-left:20px;padding-right:20px}
+    }
+
+    @media (max-height:600px){
+      .demo-modal{align-items:flex-start;padding-top:8px;padding-bottom:8px}
+      .demo-modal-panel{max-height:calc(100dvh - 16px)}
+    }
+
+    @media (hover:none){
+      .btn:hover,.socials .linkedin-link:hover{transform:none}
+    }
+
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+    }
+
   </style>
 </head>
 <body>
   <div class="page">
     <header class="topbar">
       <div class="wrap nav">
-        <a class="brand" href="#top" aria-label="Bharat WMS home">
+        <a class="brand" href="./" aria-label="Bharat WMS home">
           <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
             <defs>
               <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
@@ -1197,26 +1580,27 @@
           <a class="dd" href="#product">Product</a>
           <a class="dd" href="#solutions">Solutions</a>
           <a class="dd" href="#features">Features</a>
-          <a href="#pricing">Pricing</a>
+          
           <a class="dd" href="#resources">Resources</a>
           <a href="#contact">Contact</a>
         </nav>
 
         <div class="nav-action">
-          <a class="btn btn-main" href="#contact">Book a Demo</a>
+          <a class="btn btn-main js-open-demo" href="#">Book a Demo</a>
         </div>
 
-        <button class="hamburger" aria-label="Open navigation" aria-expanded="false">
+        <button class="hamburger" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-navigation">
           <span></span><span></span><span></span>
         </button>
 
-        <div class="mobile-menu">
+        <div class="mobile-menu" id="mobile-navigation">
           <a href="#product">Product</a>
           <a href="#solutions">Solutions</a>
           <a href="#features">Features</a>
-          <a href="#pricing">Pricing</a>
+          
           <a href="#resources">Resources</a>
           <a href="#contact">Contact</a>
+          <a class="mobile-demo js-open-demo" href="#">Book a Demo</a>
         </div>
       </div>
     </header>
@@ -1228,17 +1612,17 @@
 
           <div class="wrap hero-grid">
             <div class="hero-copy">
-              <span class="tag">Smart. Simple. Scalable.</span>
+              <span class="tag">Digital Transformation for India</span>
               <h1>Run your warehouse smarter, from <span>dock to dispatch.</span></h1>
-              <p>Bharat WMS replaces Excel, paper records, and WhatsApp coordination with one connected platform for receiving, putaway, inventory, internal movement, picking, dispatch, and reporting—built for Indian warehouses.</p>
+              <p>Bharat WMS brings warehouse operations onto one connected digital platform—from receiving and putaway to inventory, internal movement, picking, dispatch, billing, and reporting—built for Indian businesses.</p>
 
               <div class="hero-actions">
-                <a class="btn btn-light" href="#contact">Request Demo →</a>
+                <a class="btn btn-light js-open-demo" href="#">Request Demo →</a>
                 <a class="btn btn-ghost" href="#features">Explore Features</a>
               </div>
 
               <div class="hero-points">
-                <span>🇮🇳 Designed for Indian SMEs</span>
+                <span>🇮🇳 Built for Indian businesses</span>
                 <span>◉ Quick to implement</span>
                 <span>◉ Easy to use</span>
               </div>
@@ -1354,16 +1738,6 @@
                 </div>
                 <div class="laptop-base"></div>
               </div>
-
-              <div class="hero-objects" aria-hidden="true">
-                <div class="stack">
-                  <span class="a"></span>
-                  <span class="b"></span>
-                  <span class="c"></span>
-                </div>
-                <div class="small-warehouse"></div>
-                <div class="forklift"></div>
-              </div>
             </div>
           </div>
         </div>
@@ -1373,15 +1747,15 @@
             <article>
               <div class="metric-icon" style="background:#edf4ff;color:#1467de">◎</div>
               <div>
-                <strong>95%+</strong>
-                <small>Inventory Accuracy</small>
+                <strong>Accurate</strong>
+                <small>Inventory Control</small>
                 <p>Achieve best-in-class accuracy</p>
               </div>
             </article>
             <article>
               <div class="metric-icon" style="background:#eef9f3;color:#22ae66">◫</div>
               <div>
-                <strong>30%</strong>
+                <strong>Automated</strong>
                 <small>Less Manual Work</small>
                 <p>Automate tasks, save time</p>
               </div>
@@ -1389,7 +1763,7 @@
             <article>
               <div class="metric-icon" style="background:#fff5e8;color:#f1a030">⌂</div>
               <div>
-                <strong>100%</strong>
+                <strong>Live</strong>
                 <small>Real-time Visibility</small>
                 <p>Live data. Better decisions.</p>
               </div>
@@ -1422,44 +1796,12 @@
                 <li>End-to-end workflow automation</li>
                 <li>Real-time inventory and order visibility</li>
                 <li>Mobile-friendly and easy to use</li>
-                <li>Built for Indian SMEs, 3PLs & DCs</li>
+                <li>Built for Indian businesses and multi-location warehouse teams</li>
+                <li>Regional-language ready interface for wider workforce adoption</li>
               </ul>
 
               <div class="solution-visual" aria-hidden="true">
-                <svg viewBox="0 0 250 150">
-                  <defs>
-                    <linearGradient id="solWall" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stop-color="#d9e2ee"/>
-                      <stop offset="100%" stop-color="#c5d2e1"/>
-                    </linearGradient>
-                    <linearGradient id="solTruck" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stop-color="#2e82e7"/>
-                      <stop offset="100%" stop-color="#0e59c1"/>
-                    </linearGradient>
-                  </defs>
-                  <rect x="116" y="42" width="86" height="60" fill="url(#solWall)" stroke="#8fa4bb"/>
-                  <polygon points="108,44 159,12 210,44" fill="#98acbf" stroke="#8197ae"/>
-                  <rect x="146" y="60" width="26" height="42" fill="#426586"/>
-                  <rect x="111" y="102" width="96" height="3" fill="#b9c6d5"/>
-                  <g transform="translate(32,94)">
-                    <rect x="0" y="16" width="30" height="16" rx="2" fill="url(#solTruck)"/>
-                    <polygon points="30,16 44,16 58,25 44,32 30,32" fill="#216fd3"/>
-                    <circle cx="14" cy="34" r="3" fill="#2a4159"/>
-                    <circle cx="40" cy="34" r="3" fill="#2a4159"/>
-                  </g>
-                  <g transform="translate(78,86)">
-                    <rect x="0" y="22" width="30" height="16" rx="2" fill="url(#solTruck)"/>
-                    <polygon points="30,22 44,22 58,31 44,38 30,38" fill="#216fd3"/>
-                    <circle cx="14" cy="40" r="3" fill="#2a4159"/>
-                    <circle cx="40" cy="40" r="3" fill="#2a4159"/>
-                  </g>
-                  <g transform="translate(186,92)">
-                    <rect x="0" y="16" width="30" height="16" rx="2" fill="url(#solTruck)"/>
-                    <polygon points="30,16 44,16 58,25 44,32 30,32" fill="#216fd3"/>
-                    <circle cx="14" cy="34" r="3" fill="#2a4159"/>
-                    <circle cx="40" cy="34" r="3" fill="#2a4159"/>
-                  </g>
-                </svg>
+                <img src="solution-warehouse.png" alt="" />
               </div>
             </div>
           </section>
@@ -1481,7 +1823,8 @@
             <article class="card feature"><div class="bubble" style="background:#f3ecff;color:#8b5ee8">⌁</div><h3>Picking</h3><p>Wave, zone and batch picking for higher productivity and fewer errors.</p><a href="#contact">Learn more →</a></article>
             <article class="card feature"><div class="bubble" style="background:#f3ecff;color:#8b5ee8">▣</div><h3>Dispatch</h3><p>Pack, ship and generate documents with on-time dispatch commitment.</p><a href="#contact">Learn more →</a></article>
             <article class="card feature"><div class="bubble" style="background:#f3ecff;color:#8b5ee8">▥</div><h3>Reports & Visibility</h3><p>Dashboards and reports for performance, stock and operations.</p><a href="#contact">Learn more →</a></article>
-            <article class="card feature"><div class="bubble" style="background:#eef9f3;color:#22ae66">👥</div><h3>Multi-Client Support</h3><p>Built for 3PLs and multi-tenant operations with client-wise segregation.</p><a href="#contact">Learn more →</a></article>
+            <article class="card feature"><div class="bubble" style="background:#eef9f3;color:#22ae66">₹</div><h3>Billing</h3><p>Create operational charges, track billable warehouse activity, and keep billing connected to day-to-day workflows.</p><a href="#demo">Learn more →</a></article>
+          <article class="card feature"><div class="bubble" style="background:#edf4ff;color:#1467de">अ</div><h3>Regional-language ready</h3><p>Designed so regional-language workflows can be added as the product rolls out, helping reduce language barriers across warehouse teams.</p><a href="#demo">Learn more →</a></article>
           </div>
         </div>
       </section>
@@ -1504,37 +1847,30 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section" id="challenges">
         <div class="wrap">
-          <section class="card impact">
-            <div>
-              <h2>Real impact. Measurable results.</h2>
-              <p>Bharat WMS helps warehouses across India drive efficiency and growth.</p>
-
-              <div class="impact-grid">
-                <div class="mini-kpi"><div class="mini-icon" style="background:#edf4ff;color:#1467de">◎</div><strong>95%+</strong><span>Inventory Accuracy</span></div>
-                <div class="mini-kpi"><div class="mini-icon" style="background:#eef9f3;color:#22ae66">◫</div><strong>30%</strong><span>Less Manual Work</span></div>
-                <div class="mini-kpi"><div class="mini-icon" style="background:#fff5e8;color:#f1a030">◍</div><strong>20%</strong><span>Faster Order Fulfilment</span></div>
-                <div class="mini-kpi"><div class="mini-icon" style="background:#fff1f2;color:#ee6f79">✓</div><strong>99.5%</strong><span>On-time Dispatch</span></div>
-                <div class="mini-kpi"><div class="mini-icon" style="background:#f3ecff;color:#8b5ee8">☰</div><strong>100%</strong><span>Data Visibility</span></div>
-                <div class="mini-kpi"><div class="mini-icon" style="background:#eef9f3;color:#22ae66">₹</div><strong>Lower</strong><span>Operating Costs</span></div>
-              </div>
-            </div>
-
-            <aside class="secure">
-              <div class="shield">✓</div>
-              <h3>Secure. Reliable. Built for Scale.</h3>
-              <ul>
-                <li>Role-based access and audit trails</li>
-                <li>Cloud-ready with enterprise-grade security</li>
-                <li>Scale from a single warehouse to multi-location operations</li>
-              </ul>
-            </aside>
-          </section>
+          <div class="section-heading"><h2>Four challenges holding Indian warehouses back.</h2><p>Bharat WMS is designed around the operational problems teams face every day.</p></div>
+          <div class="feature-grid">
+            <article class="card feature"><div class="bubble" style="background:#fff1f2;color:#d94d5b">01</div><h3>Fragmented Operations</h3><p>Spreadsheets, paper records and chat-based coordination create disconnected workflows and repeated manual work.</p></article>
+            <article class="card feature"><div class="bubble" style="background:#fff5e8;color:#e89022">02</div><h3>Inventory Visibility</h3><p>Teams struggle to know what stock is available, where it is located and what movement is happening right now.</p></article>
+            <article class="card feature"><div class="bubble" style="background:#edf4ff;color:#1467de">03</div><h3>Process Control</h3><p>Receiving, putaway, picking and dispatch often depend on people rather than standardized digital workflows.</p></article>
+            <article class="card feature"><div class="bubble" style="background:#eef9f3;color:#22ae66">04</div><h3>Workforce Adoption</h3><p>Complex software and language barriers can slow adoption across warehouse teams and locations.</p></article>
+          </div>
         </div>
       </section>
 
-      <section class="section" id="pricing">
+      <section class="section" id="resources">
+        <div class="wrap">
+          <div class="section-heading"><h2>Warehouse insights for India.</h2><p>Practical ideas on digitization, inventory control and modern warehouse operations.</p></div>
+          <div class="feature-grid">
+            <article class="card feature external-article"><div class="bubble">↗</div><span class="article-source">External article · Shiprocket</span><h3>Top Warehouse Management Trends in India [2026]</h3><p>Shiprocket looks at automation, AI, inventory intelligence, sustainability and the technologies shaping warehouse operations in India.</p><a href="https://www.shiprocket.in/blog/top-warehouse-management-trends/" target="_blank" rel="noopener noreferrer">Read article →</a></article>
+            <article class="card feature external-article"><div class="bubble">↗</div><span class="article-source">External article · Economic Times</span><h3>Automation Redraws India’s Warehousing Playbook</h3><p>The Economic Times examines how automation is changing inventory movement, picking, dispatch and productivity across Indian warehouses.</p><a href="https://economictimes.indiatimes.com/small-biz/sme-sector/automation-redraws-indias-warehousing-playbook/articleshow/126767378.cms" target="_blank" rel="noopener noreferrer">Read article →</a></article>
+            <article class="card feature external-article"><div class="bubble">↗</div><span class="article-source">External article · Reuters</span><h3>Why Modern Warehousing Demand Is Growing in India</h3><p>Reuters reports on the shift toward modern warehouse and industrial space as companies expand and diversify supply chains in India.</p><a href="https://www.reuters.com/business/warehouse-developers-bet-india-companies-look-beyond-china-2024-03-18/" target="_blank" rel="noopener noreferrer">Read article →</a></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="demo">
         <div class="wrap">
           <section class="card cta">
             <div class="cta-shell">
@@ -1544,28 +1880,97 @@
               </div>
 
               <div class="cta-actions">
-                <a class="btn btn-light" href="#contact">Book a Demo →</a>
-                <a class="btn btn-ghost" href="#contact">Talk to Us →</a>
+                <a class="btn btn-light js-open-demo" href="#">Book a Demo →</a>
+                <a class="btn btn-ghost js-talk-us" href="#contact-details">Talk to Us →</a>
               </div>
 
               <div class="cta-art" aria-hidden="true">
-                <svg viewBox="0 0 220 112">
+                <svg viewBox="0 0 320 150" role="img">
                   <defs>
-                    <linearGradient id="ctaGrad" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stop-color="#2f86ec"/>
-                      <stop offset="100%" stop-color="#0e57bf"/>
+                    <linearGradient id="whFront" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#3c97f4"/>
+                      <stop offset="55%" stop-color="#1c6fd0"/>
+                      <stop offset="100%" stop-color="#0b4697"/>
+                    </linearGradient>
+                    <linearGradient id="whSide" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#0d58ad"/>
+                      <stop offset="100%" stop-color="#083d7d"/>
+                    </linearGradient>
+                    <linearGradient id="roofGrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#7ec4ff"/>
+                      <stop offset="100%" stop-color="#2a7cda"/>
+                    </linearGradient>
+                    <linearGradient id="truckGrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#3386e8"/>
+                      <stop offset="100%" stop-color="#0c4d9e"/>
+                    </linearGradient>
+                    <linearGradient id="boxGrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#efc890"/>
+                      <stop offset="100%" stop-color="#b87940"/>
                     </linearGradient>
                   </defs>
-                  <rect x="100" y="40" width="90" height="56" rx="2" fill="url(#ctaGrad)"/>
-                  <polygon points="92,40 145,10 198,40" fill="#4394ec"/>
-                  <rect x="132" y="56" width="28" height="40" fill="#0e3569"/>
-                  <rect x="8" y="68" width="28" height="16" fill="#d39b5c" stroke="#e8c18c"/>
-                  <rect x="38" y="68" width="28" height="16" fill="#d39b5c" stroke="#e8c18c"/>
-                  <g transform="translate(166,50)">
-                    <rect x="0" y="22" width="30" height="18" rx="2" fill="#1761c1"/>
-                    <polygon points="30,22 44,22 58,31 44,40 30,40" fill="#216fd3"/>
-                    <circle cx="14" cy="42" r="3" fill="#253d56"/>
-                    <circle cx="40" cy="42" r="3" fill="#253d56"/>
+
+                  <ellipse cx="194" cy="137" rx="120" ry="8.5" fill="#03204d" opacity=".28"/>
+                  <polygon points="115,43 210,16 295,47 199,75" fill="url(#roofGrad)"/>
+                  <polygon points="115,43 199,75 199,132 115,109" fill="url(#whSide)"/>
+                  <polygon points="199,75 295,47 295,124 199,132" fill="url(#whFront)"/>
+
+                  <polyline points="115,43 210,16 295,47" fill="none" stroke="#9ed8ff" stroke-width="3.2" opacity=".8"/>
+                  <g opacity=".18" stroke="#dff0ff" stroke-width="1.8">
+                    <line x1="216" y1="69" x2="216" y2="124"/>
+                    <line x1="233" y1="64" x2="233" y2="124"/>
+                    <line x1="250" y1="59" x2="250" y2="124"/>
+                    <line x1="267" y1="54" x2="267" y2="124"/>
+                    <line x1="284" y1="50" x2="284" y2="124"/>
+                  </g>
+
+                  <rect x="221" y="83" width="48" height="42" rx="2" fill="#092f64"/>
+                  <rect x="225" y="87" width="40" height="38" fill="#0c3d78"/>
+                  <g stroke="#3773ad" stroke-width="1.7" opacity=".95">
+                    <line x1="225" y1="94" x2="265" y2="94"/>
+                    <line x1="225" y1="102" x2="265" y2="102"/>
+                    <line x1="225" y1="110" x2="265" y2="110"/>
+                    <line x1="225" y1="118" x2="265" y2="118"/>
+                  </g>
+
+                  <rect x="203" y="124" width="74" height="6.5" rx="2" fill="#dbe8f5"/>
+                  <rect x="203" y="130" width="74" height="4.5" rx="2" fill="#7c90a4"/>
+
+                  <rect x="71" y="125" width="84" height="5" rx="1.2" fill="#7a4d2a"/>
+                  <rect x="76" y="106" width="30" height="19" rx="1.5" fill="url(#boxGrad)" stroke="#f2d0a3"/>
+                  <path d="M91 106v19M76 112h30" stroke="#a96936" stroke-width="1.2" opacity=".7"/>
+
+                  <rect x="107" y="100" width="34" height="25" rx="1.5" fill="url(#boxGrad)" stroke="#f2d0a3"/>
+                  <path d="M124 100v25M107 108h34" stroke="#a96936" stroke-width="1.2" opacity=".7"/>
+
+                  <rect x="84" y="84" width="34" height="22" rx="1.5" fill="url(#boxGrad)" stroke="#f2d0a3"/>
+                  <path d="M101 84v22M84 91h34" stroke="#a96936" stroke-width="1.2" opacity=".7"/>
+
+                  <rect x="48" y="109" width="25" height="16" rx="1.5" fill="url(#boxGrad)" stroke="#f2d0a3"/>
+                  <path d="M60.5 109v16M48 114h25" stroke="#a96936" stroke-width="1.15" opacity=".7"/>
+
+                  <g transform="translate(130 92)">
+                    <rect x="0" y="18" width="30" height="18" rx="4" fill="#f2a62b"/>
+                    <rect x="17" y="4" width="15" height="17" rx="2" fill="#f8b53d"/>
+                    <rect x="20" y="7" width="10" height="9" fill="#bfe6ff" opacity=".85"/>
+                    <rect x="33" y="0" width="3" height="37" rx="1" fill="#20354d"/>
+                    <rect x="36" y="29" width="16" height="3" fill="#20354d"/>
+                    <circle cx="8" cy="37" r="5" fill="#273747"/>
+                    <circle cx="26" cy="37" r="5" fill="#273747"/>
+                    <circle cx="8" cy="37" r="2" fill="#8b9dad"/>
+                    <circle cx="26" cy="37" r="2" fill="#8b9dad"/>
+                  </g>
+
+                  <g transform="translate(244 89)">
+                    <rect x="0" y="9" width="39" height="27" rx="3" fill="url(#truckGrad)"/>
+                    <path d="M39 16h15l13 10v10H39z" fill="#1d70cd"/>
+                    <path d="M45 20h9l8 6.5H45z" fill="#b9e4ff" opacity=".92"/>
+                    <rect x="49" y="28" width="18" height="8" rx="2" fill="#0a3d7e"/>
+                    <circle cx="12" cy="39" r="6" fill="#26374a"/>
+                    <circle cx="52" cy="39" r="6" fill="#26374a"/>
+                    <circle cx="12" cy="39" r="2.4" fill="#aeb9c5"/>
+                    <circle cx="52" cy="39" r="2.4" fill="#aeb9c5"/>
+                    <rect x="5" y="14" width="27" height="2" fill="#6fb8f5" opacity=".7"/>
                   </g>
                 </svg>
               </div>
@@ -1574,10 +1979,48 @@
         </div>
       </section>
 
+
+
+      <div class="demo-modal" id="demo-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title">
+        <div class="demo-modal-backdrop" data-close-demo></div>
+        <div class="demo-modal-panel" role="document">
+          <button class="demo-modal-close" type="button" aria-label="Close demo request" data-close-demo>×</button>
+          <div class="demo-modal-head">
+            <span class="demo-modal-kicker">BHARAT WMS</span>
+            <h2 id="demo-modal-title">Request a personalized demo</h2>
+            <p>Tell us a little about your business and warehouse operations. Our team can tailor the demo to your needs.</p>
+          </div>
+          <form
+            class="demo-grid demo-modal-form"
+            id="demo-request-form"
+            action="https://formsubmit.co/docksynclogisticstechllp@gmail.com"
+            method="POST"
+          >
+            <input type="hidden" name="_subject" value="New Bharat WMS Demo Request">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_url" value="https://vanshkachare-tech.github.io/bharat-wms-website/">
+            <input class="form-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <label>Full name<input required name="Full Name" autocomplete="name" placeholder="Your name"></label>
+            <label>Business email<input required type="email" name="Email" autocomplete="email" placeholder="you@company.com"></label>
+            <label>Phone number<input required name="Phone" autocomplete="tel" placeholder="+91"></label>
+            <label>Company<input required name="Company" autocomplete="organization" placeholder="Company name"></label>
+            <label>City / State<input name="City / State" placeholder="Mumbai, Maharashtra"></label>
+            <label>Warehouses / locations<input name="Warehouses / Locations" placeholder="e.g. 2 locations"></label>
+            <label class="wide">What would you like to digitize?<textarea name="Digitization Requirements" rows="4" placeholder="Receiving, inventory, picking, dispatch, billing..."></textarea></label>
+            <p class="wide demo-consent">By submitting this form, you agree that DockSync Logistics Tech LLP may contact you regarding Bharat WMS. See our <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>
+            <div class="wide demo-submit-status" id="demo-submit-status" role="status" aria-live="polite"></div>
+            <div class="wide demo-modal-actions">
+              <button class="btn btn-main" id="demo-submit-button" type="submit">Request Demo →</button>
+              <button class="btn demo-cancel" type="button" data-close-demo>Cancel</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
       <footer class="footer" id="contact">
         <div class="wrap footer-grid">
           <div class="footer-brand">
-            <a class="brand" href="#top">
+            <a class="brand" href="./">
               <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
                 <path d="M8 26 32 10l24 16" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
                 <rect x="12" y="22" width="40" height="30" rx="2.5" fill="none" stroke="#ffffff" stroke-width="4"/>
@@ -1590,12 +2033,13 @@
                 <small>Smarter Warehouses. Stronger Supply Chains.</small>
               </span>
             </a>
-            <p>Affordable, easy-to-use warehouse management software for Indian SMEs, 3PLs and distribution centres.</p>
+            <p>Warehouse management software built to accelerate digital transformation for Indian businesses.</p>
             <div class="socials">
-              <span>in</span>
-              <span>○</span>
-              <span>◐</span>
-              <span>✕</span>
+              <a class="linkedin-link" href="https://www.linkedin.com/company/docksync-logistics-tech-llp/" target="_blank" rel="noopener noreferrer" aria-label="DockSync Logistics Tech LLP on LinkedIn" title="LinkedIn">
+                <svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.32 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.1 20.45H3.54V9H7.1v11.45Z"/>
+                </svg>
+              </a>
             </div>
           </div>
 
@@ -1603,21 +2047,18 @@
             <h4>Product</h4>
             <a href="#product">Overview</a>
             <a href="#features">Features</a>
-            <a href="#solutions">Integrations</a>
-            <a href="#pricing">Pricing</a>
+            
           </div>
 
           <div>
             <h4>Solutions</h4>
-            <a href="#solutions">For 3PLs</a>
             <a href="#solutions">For SMEs</a>
-            <a href="#solutions">Distribution Centres</a>
             <a href="#solutions">Multi-Location Operations</a>
           </div>
 
-          <div id="resources">
+          <div id="footer-resources">
             <h4>Resources</h4>
-            <a href="#">Blog</a>
+            <a href="#resources">Blog</a>
             <a href="#">Case Studies</a>
             <a href="#">Help Center</a>
             <a href="#">Downloads</a>
@@ -1628,20 +2069,28 @@
             <a href="#">About Us</a>
             <a href="#">Careers</a>
             <a href="#contact">Contact Us</a>
-            <a href="#contact">Book a Demo</a>
+            <a href="#" class="js-open-demo">Book a Demo</a>
           </div>
 
-          <div>
+          <div id="contact-details" class="contact-details">
             <h4>Get in Touch</h4>
-            <a href="tel:+919876543210">☎ +91 98765 43210</a>
-            <a href="mailto:hello@bharatwms.com">✉ hello@bharatwms.com</a>
+            <a class="contact-link" href="tel:+919326265623">☎ +91 93262 65623</a>
+            <a class="contact-link" href="tel:+918758202089">☎ +91 87582 02089</a>
+            <a class="contact-link contact-email" href="mailto:docksynclogisticstechllp@gmail.com">✉ docksynclogisticstechllp@gmail.com</a>
             <span class="plain">⌖ Mumbai, India</span>
           </div>
         </div>
 
         <div class="wrap footer-bottom">
-          <span>© 2026 Bharat WMS. All rights reserved.</span>
-          <span><a href="#">Privacy Policy</a> &nbsp;&nbsp; <a href="#">Terms of Service</a></span>
+          <span>© 2026 Bharat WMS. A product of DockSync Logistics Tech LLP. All rights reserved.</span>
+          <span class="footer-legal-contact">
+            <a href="mailto:docksynclogisticstechllp@gmail.com">docksynclogisticstechllp@gmail.com</a>
+            <span aria-hidden="true">·</span>
+            <a href="tel:+919326265623">+91 93262 65623</a>
+            <span aria-hidden="true">·</span>
+            <a href="tel:+918758202089">+91 87582 02089</a>
+          </span>
+          <span class="footer-policy-links"><a href="privacy.html">Privacy Policy</a> &nbsp;&nbsp; <a href="terms.html">Terms of Service</a></span>
         </div>
       </footer>
     </main>
@@ -1653,17 +2102,122 @@
     const mobileLinks = document.querySelectorAll('.mobile-menu a');
 
     if (burger) {
+      const closeMobileMenu = () => {
+        topbar.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+      };
       burger.addEventListener('click', () => {
         const open = topbar.classList.toggle('open');
         burger.setAttribute('aria-expanded', String(open));
       });
-      mobileLinks.forEach(link => {
-        link.addEventListener('click', () => {
-          topbar.classList.remove('open');
-          burger.setAttribute('aria-expanded', 'false');
-        });
+      mobileLinks.forEach(link => link.addEventListener('click', closeMobileMenu));
+      window.addEventListener('resize', () => { if (window.innerWidth > 1050) closeMobileMenu(); });
+      document.addEventListener('keydown', (e) => { if(e.key === 'Escape') closeMobileMenu(); });
+    }
+
+    const demoModal = document.getElementById('demo-modal');
+    const demoOpeners = document.querySelectorAll('.js-open-demo');
+    const demoClosers = document.querySelectorAll('[data-close-demo]');
+    const talkUsLinks = document.querySelectorAll('.js-talk-us');
+    const contactDetails = document.getElementById('contact-details');
+
+    function openDemoModal(){
+      if(!demoModal) return;
+      demoModal.classList.add('is-open');
+      demoModal.setAttribute('aria-hidden','false');
+      document.body.classList.add('modal-open');
+      const status = document.getElementById('demo-submit-status');
+      const submitButton = document.getElementById('demo-submit-button');
+      if(status){
+        status.className = 'wide demo-submit-status';
+        status.textContent = '';
+      }
+      if(submitButton){
+        submitButton.disabled = false;
+        submitButton.textContent = 'Request Demo →';
+      }
+      setTimeout(() => demoModal.querySelector('input:not([type="hidden"])')?.focus(), 50);
+    }
+
+    function closeDemoModal(){
+      if(!demoModal) return;
+      demoModal.classList.remove('is-open');
+      demoModal.setAttribute('aria-hidden','true');
+      document.body.classList.remove('modal-open');
+    }
+
+    demoOpeners.forEach(link => link.addEventListener('click', (e) => {
+      e.preventDefault();
+      openDemoModal();
+    }));
+    demoClosers.forEach(el => el.addEventListener('click', closeDemoModal));
+    document.addEventListener('keydown', (e) => { if(e.key === 'Escape') closeDemoModal(); });
+
+    talkUsLinks.forEach(link => link.addEventListener('click', () => {
+      if(!contactDetails) return;
+      contactDetails.classList.add('is-highlighted');
+      setTimeout(() => contactDetails.classList.remove('is-highlighted'), 5000);
+    }));
+
+    const demoForm = document.getElementById('demo-request-form');
+    const demoStatus = document.getElementById('demo-submit-status');
+    const demoSubmitButton = document.getElementById('demo-submit-button');
+
+    function setDemoStatus(type, message){
+      if(!demoStatus) return;
+      demoStatus.className = 'wide demo-submit-status is-visible ' + type;
+      demoStatus.innerHTML = message;
+    }
+
+    if(demoForm){
+      demoForm.addEventListener('submit', async (event) => {
+        event.preventDefault();
+
+        if(!demoForm.reportValidity()) return;
+
+        const originalButtonText = demoSubmitButton?.textContent || 'Request Demo →';
+        if(demoSubmitButton){
+          demoSubmitButton.disabled = true;
+          demoSubmitButton.textContent = 'Sending…';
+        }
+        setDemoStatus('is-sending', 'Sending your request securely…');
+
+        try{
+          const formData = new FormData(demoForm);
+          const response = await fetch('https://formsubmit.co/ajax/docksynclogisticstechllp@gmail.com', {
+            method: 'POST',
+            headers: { 'Accept': 'application/json' },
+            body: formData
+          });
+
+          const result = await response.json().catch(() => ({}));
+
+          if(!response.ok || result.success === false){
+            throw new Error(result.message || 'Submission failed');
+          }
+
+          setDemoStatus(
+            'is-success',
+            '<strong>Demo request sent.</strong> Thank you — the Bharat WMS team will contact you using the details you provided.'
+          );
+          demoForm.reset();
+
+          if(demoSubmitButton){
+            demoSubmitButton.textContent = 'Request sent ✓';
+          }
+        }catch(error){
+          setDemoStatus(
+            'is-error',
+            '<strong>We could not send the form automatically.</strong> Please email <a href="mailto:docksynclogisticstechllp@gmail.com">docksynclogisticstechllp@gmail.com</a> or call <a href="tel:+919326265623">+91 93262 65623</a> / <a href="tel:+918758202089">+91 87582 02089</a>.'
+          );
+          if(demoSubmitButton){
+            demoSubmitButton.disabled = false;
+            demoSubmitButton.textContent = originalButtonText;
+          }
+        }
       });
     }
+
   </script>
 </body>
 </html>
